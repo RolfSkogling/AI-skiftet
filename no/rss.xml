@@ -7,8 +7,57 @@
     <description>Daglig dekning av KI-utviklingen med nordisk vinkling: modeller, forskning, fysisk AI, maskinvare, kvante, arbeidsmarked, regulering og debatt.</description>
     <language>nb-NO</language>
     <copyright>© 2026 Rolf Skogling</copyright>
-    <lastBuildDate>Fri, 27 Nov 2026 05:43:52 +0200</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 09:35:06 +0200</lastBuildDate>
     <generator>tools/feeds/build_news_rss.py</generator>
+    <item>
+      <title>Kryptografer danner granskingsgruppe mens påstanden om knekt RSA mangler belegg</title>
+      <link>https://ai-skiftet.se/no/nyheter/#dag-2026-11-30</link>
+      <guid isPermaLink="false">ai-skiftet-notis-2026-11-30-kryptografer-bildar-granskningsgrupp-medan-ryktet-om-knackt-rsa</guid>
+      <pubDate>Mon, 30 Nov 2026 06:04:00 +0200</pubDate>
+      <dc:creator>Rolf Skogling</dc:creator>
+      <category>forskning</category>
+      <description><![CDATA[<p>21 kryptografiforskere har dannet Cryptography Incident Review Group, som per 29. november ennå ikke hadde publisert den varslede uttalelsen sin. Anthropic-ingeniøren Steve Weis, som delte lenken samme dag, understreket at gruppen er uavhengig og ikke et initiativ fra Anthropic.</p>
+<p>Bakgrunnen er et rykte om at et ledende KI-laboratorium skal ha knekt RSA-kryptering med 2048-bits nøkler. Ryktet fikk spredning etter at dataforskeren Scott Aaronson i en bloggkommentar 24. november skrev at han hadde hørt mange rykter om at ett eller begge laboratoriene sitter på et upublisert resultat om faktorisering i polynomisk tid, men at han ikke vet hvor mye han skal tro på det. Dagen etter presiserte han at han er så godt som sikker på at laboratoriene har upubliserte kryptografiresultater, men at han ikke vet hva de inneholder, og at det han er sikker på faller langt under faktorisering i polynomisk tid. Elon Musk kommenterte deretter ryktet i et svar på X og skrev at han hadde hørt det fra noen få personer. Det finnes ingen offentlig dokumentasjon på at noen har faktorisert en 2048-bits nøkkel: ingen metode, ingen artikkel og ingen faktorisert nøkkel er lagt fram, og ingen av laboratoriene har bekreftet ryktet.</p>
+<p>Det største KI-assisterte faktoriseringsresultatet som er offentliggjort, er RSA-896, altså 896 bits og 1 152 bits kortere enn en 2048-bits nøkkel, gjennomført 19. september 2026 av Weis, som brukte Claude til å portere faktoriseringsprogramvaren CADO-NFS til GPU. Beregningen bygger på klassiske metoder og innebærer ingen ny matematisk snarvei, og Weis oppgav selv at resultatet ikke påvirker sikkerheten i RSA-2048-nøkler som er i drift. For Norden styres tempoet av migreringsplanene, ikke av ryktet. Svenske BankID oppgav 18. november at forberedelsene for å innføre postkvantekryptografi har pågått over lengre tid, at privatpersoner ikke skal merke endringen, og at bedrifter og myndigheter som bruker BankID i sine digitale tjenester må gjøre justeringer, med beskjed om hvilke neste år. Finans Norge ga i mars 2026 ut et veikart for en kvantesikker finansnæring, som organisasjonen selv beskriver som et veiledende styrings- og modenhetsverktøy og ikke som bindende krav; tidsgrensen 2035 står i det veikartet. Norges Bank skriver i Finansiell infrastruktur 2026 at kvantedatamaskiner på sikt kan true sikkerhetsmekanismene i den finansielle infrastrukturen, og at det derfor er nødvendig å innføre kvantesikker kryptografi, og viser til Finans Norges råd til sektoren. Noe tilsvarende bransjeveikart for svenske banker har vi ikke funnet; på nasjonalt nivå ga NCSC i 2026 ut anbefalinger for overgangen til kvantesikker kryptografi.</p>
+<p class="news-card__source">Kilde: <a href="https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption">CoinDesk</a>, <a href="https://scottaaronson.blog/?p=10362">Shtetl-Optimized</a>, <a href="https://postquantum.com/security-pqc/rsa-896-factored-claude-gpus/">postquantum.com</a>, <a href="https://techtidningen.se/bankid-forbereder-sig-for-kvanteran/">Techtidningen</a>, <a href="https://www.finansnorge.no/tema/digitalisering/veikart-for-en-kvantesikker-finansnaring/">Finans Norge</a>, <a href="https://www.ncsc.se/siteassets/publikationer/nationella-rekommendationer-for-overgangen-till-kvantsaker-kryptografi-2026_tga.pdf">NCSC</a></p>]]></description>
+    </item>
+    <item>
+      <title>Vipps MobilePay kutter rundt tjue stillinger og peker på automatisering og KI</title>
+      <link>https://ai-skiftet.se/no/nyheter/#dag-2026-11-30</link>
+      <guid isPermaLink="false">ai-skiftet-notis-2026-11-30-vipps-mobilepay-drar-in-ett-tjugotal-tjanster-och</guid>
+      <pubDate>Mon, 30 Nov 2026 06:03:00 +0200</pubDate>
+      <dc:creator>Rolf Skogling</dc:creator>
+      <category>arbetsmarknad</category>
+      <category>norden</category>
+      <description><![CDATA[<p>Betalingstjenesten Vipps MobilePay kutter rundt tjue stillinger og peker på automatisering og KI. Selskapet har omkring 600 ansatte i Norge, Finland og Danmark, og oppgir at færre rutineoppgaver må løses manuelt når arbeidsmåtene endres.</p>
+<p>Kuttene gjelder ifølge selskapet de teamene som jobber med kundehåndtering, og ingen utenfor det området berøres. Kampanje presiserer at kundeservice, merchant services og arbeidet mot økonomisk kriminalitet inngår i det. Kommunikasjonssjef Kari Kjær sier til FinansWatch at noen har fått tilbud om nye arbeidsoppgaver og andre tilbud om deltid, og at selskapet samtidig rekrutterer inn i team der det er behov for flere folk. Selskapet oppgir at det ikke kan gi et eksakt tall, og at litt over 20 ansatte er berørt, så tallet skal leses som omtrentlig. Hvordan de fordeler seg mellom de tre landene, framgår ikke av rapporteringen.</p>
+<p>For Norden er Vipps MobilePay ett av flere finansselskaper som oppgir KI når bemanningen reduseres, men bildet er ikke entydig. DNB oppgav i oktober KI som en årsak da banken kuttet rundt 400 årsverk innen teknologi og tjenester. Gjensidige har derimot uttrykkelig sagt at KI ikke er den direkte årsaken til de inntil 40 årsverkene som kuttes, og <span lang="nb">SpareBank 1 Utvikling</span> kaller nedleggelsen av det felles kundesenteret en samlet strategisk vurdering og ikke én enkelt teknologi. Finansforbundet i Norge innvendte i forbindelse med DNBs beskjed at effektiviseringsgevinsten kan tas ut som lavere bemanning, men også som bedre tjenester og mer tid til oppgaver der menneskelig vurdering veier tungt, og advarer mot at KI risikerer å bli en generell begrunnelse i bransjen.</p>
+<p class="news-card__source">Kilde: <a href="https://www.kode24.no/artikkel/vipps-nedbemanner-pa-grunn-av-ki/279724">kode24</a>, <a href="https://www.kampanje.com/premium/vipps-nedbemanner-peker-pa-ki-og-automatisering/1045166">Kampanje</a>, <a href="https://finanswatch.no/nyheter/fintech/article19871269.ece">FinansWatch</a>, <a href="https://www.finansfokus.no/2026/10/28/gjensidige-kutter-inntil-40-arsverk/">Finansfokus</a>, <a href="https://e24.no/naeringsliv/i/lKPJvA/sparebank-1-legger-ned-felles-kundesenter-113-ansatte-beroeres">E24</a>, <a href="https://www.finansforbundet.no/folk-og-fag/forbundsnytt/dnb-kutter-400-arsverk-for-fort/">Finansforbundet</a></p>]]></description>
+    </item>
+    <item>
+      <title>Samsung viste sin første egenutviklede humanoidprototype for styret</title>
+      <link>https://ai-skiftet.se/no/nyheter/#dag-2026-11-30</link>
+      <guid isPermaLink="false">ai-skiftet-notis-2026-11-30-samsung-visade-sin-forsta-egenutvecklade-humanoidprototyp-for-styrelsen</guid>
+      <pubDate>Mon, 30 Nov 2026 06:02:00 +0200</pubDate>
+      <dc:creator>Rolf Skogling</dc:creator>
+      <category>fysisk-ai</category>
+      <description><![CDATA[<p>Samsung Electronics viste 26. november sin første egenutviklede humanoidprototype for styret i selskapet, og planlegger å presentere den offentlig på messen CES i Las Vegas i januar.</p>
+<p>Det rapporterte Reuters med en person med innsyn i saken som kilde, og Samsung ville ikke kommentere. Samsung har siden årsskiftet 2024/2025 vært største eier i det sørkoreanske Rainbow Robotics, som bygger humanoider, så prototypen er selskapets første egne snarere enn dets første berøring med området. Samme uke presenterte det kinesiske UBTECH Robotics industrihumanoiden Walker S3, som ifølge selskapet veier 59,3 kilo, har 51 frihetsgrader og to batterier som kan byttes under drift. De opplysningene kommer fra UBTECHs egen kunngjøring og ikke fra uavhengige tester, og selskapet oppgav verken pris eller leveringstid.</p>
+<p>For Norden finnes det allerede kapasitet i feltet, men eierbildet er internasjonalt. Norskgrunnlagte 1X Technologies utvikler humanoider og har fortsatt produksjon og ingeniørroller i Moss. ABB har sin robotvirksomhet med stor produksjon i Västerås, men divisjonen har siden oktober 2025 vært under salg til SoftBank, og handelen er ennå ikke gjennomført. Universal Robots og MiR i Odense, begge eid av amerikanske Teradyne, leverer samarbeidsroboter og mobile enheter til industrien. Spørsmålet for nordisk verkstedindustri er hvilke oppgaver som er verdt å flytte til en humanoid framfor til en fast montert robotcelle, en avveining som robotikkforskningen ved SINTEF og NTNU arbeider med.</p>
+<p class="news-card__source">Kilde: <a href="https://www.unite.ai/samsung-electronics-plans-ces-debut-for-humanoid-prototype/">Reuters via Unite AI</a>, <a href="https://news.samsung.com/ca/samsung-electronics-to-become-largest-shareholder-in-rainbow-robotics">Samsung Newsroom</a>, <a href="https://www.unite.ai/ubtech-introduces-walker-s3-as-its-new-industrial-humanoid-robot/">Unite AI</a>, <a href="https://pandaily.com/ubtech-walker-s3-industrial-humanoid-2070-tops-eight-hour-runtime">Pandaily</a>, <a href="https://group.softbank/en/news/press/20251008">SoftBank</a></p>]]></description>
+    </item>
+    <item>
+      <title>Vallonia stanser Googles datasenterbygging – den endrede tillatelsen ble trukket i august</title>
+      <link>https://ai-skiftet.se/no/nyheter/#dag-2026-11-30</link>
+      <guid isPermaLink="false">ai-skiftet-notis-2026-11-30-vallonien-stoppar-googles-datacenterbygge-det-andrade-tillstandet-drogs</guid>
+      <pubDate>Mon, 30 Nov 2026 06:01:00 +0200</pubDate>
+      <dc:creator>Rolf Skogling</dc:creator>
+      <category>infrastruktur</category>
+      <description><![CDATA[<p>Inspektørene i den vallonske regionen beordret 26. november at arbeidet med Googles datasenter i Farciennes i Belgia skulle opphøre.</p>
+<p>Den vallonske ministeren for territorium og infrastruktur, François Desquesnes, trakk tillatelsen for den endrede utformingen allerede i august, etter en borgers klage, og arbeidet hadde ifølge VRT fortsatt i måneder uten tillatelse for den endringen. Google bestrider bildet og oppgir at den opprinnelige tillatelsen ikke er omstridt og fortsatt gjelder, og at arbeidet siden august i hovedsak har vært sikringsarbeid og arbeid som den tillatelsen tillater. Anmeldelsen kom fra Greenpeace Belgia, som dokumenterte det fortsatte arbeidet med satellitt- og dronebilder og ba om et hastetiltak. Omkring 300 bygningsarbeidere skal ha vært på plass da beskjeden kom.</p>
+<p>Striden gjelder prosjektets endrede utforming og vannbruk. Den opprinnelige tillatelsen fra 2024 omfattet tre luftkjølte datasentre, men i 2025 slo selskapet sammen to bygninger til én større og byttet til kjøling med vann fra elven Sambre. Søknaden omfattet 600 kubikkmeter elvevann i timen, der mindre enn en fjerdedel skulle føres tilbake. Google klaget inndragningen inn for Belgias Conseil d’État 17. oktober, og offentlig høring er satt til 7. januar 2027. For Norden er dette en tilsyns- og håndhevingssak og ikke et eksempel på at en pågående tillatelsesbehandling stanser en utbygging, og det er den forskjellen som er lærdommen. Svenske og norske kommuner behandler reguleringsplan, byggetillatelse og arealbruk, mens nettkonsesjon behandles av Energimarknadsinspektionen i Sverige og tilknytningskapasiteten håndteres av netteierne. Vannkjølingen er samtidig punktet der nordiske prosjekter møter samme spørsmål som Farciennes: hvor mye vann som tas ut av et vassdrag og hvor mye som føres tilbake, behandles separat fra kraftforsyningen.</p>
+<p class="news-card__source">Kilde: <a href="https://www.vrt.be/vrtnws/nl/2026/11/25/google-bouwt-verder-aan-datacenter-farciennes-zonder-vergunning/">VRT 25 nov</a>, <a href="https://www.vrt.be/vrtnws/nl/2026/11/28/google-legt-hudige-werken-aan-datacenter-in-farciennes-stil-maa/">VRT 28 nov</a>, <a href="https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row">The Next Web</a>, <a href="https://www.rtbf.be/article/google-introduit-un-recours-au-conseil-d-etat-pour-son-site-de-farciennes-11807178">RTBF</a></p>]]></description>
+    </item>
     <item>
       <title>EU-kommisjonen foreslår kvantelov og teknologifond med 50 milliarder euro som mål</title>
       <link>https://ai-skiftet.se/no/nyheter/#dag-2026-11-27</link>
@@ -927,55 +976,6 @@
 <p>Ifølge selskapet fungerer roboten i eksisterende butikker uten ombygging og skal selges mot månedlig betaling. Pilotprosjekter hos forhandlere er planlagt i 2027, og kilden nevner ingen finansiering. Ytelsesopplysningene kommer fra selskapet selv og er ikke uavhengig kontrollert, og det gjenstår å vise at roboten kan plassere varer pålitelig uten stadig fjernhjelp. Opplysningene bygger på selskapets eget innlegg på X, gjengitt av RuntimeWire.</p>
 <p>For Norden … Nattpåfylling er en kostnadspost for dagligvarekjeder som ICA, Coop, NorgesGruppen og Rema 1000, men det er ikke annonsert noen nordiske piloter. Norskgrunnlagte 1X Technologies bygger humanoider, og danske Universal Robots jobber med industri- og lagerrobotikk, så spørsmålet om hvordan roboter klarer butikkgulvet er relevant for nordisk robotikk hvis Theseus’ pilotresultater i 2027 holder.</p>
 <p class="news-card__source">Kilde: <a href="https://runtimewire.com/article/theseus-robotics-supermarket-humanoids-overnight-restocking">RuntimeWire</a></p>]]></description>
-    </item>
-    <item>
-      <title>Nordisk KI-prosjekt for kraftnettet får inntil 13,3 millioner euro – DTU leder sammen med Lund og NTNU</title>
-      <link>https://ai-skiftet.se/no/nyheter/#dag-2026-11-08</link>
-      <guid isPermaLink="false">ai-skiftet-notis-2026-11-08-nordiskt-ai-projekt-for-elnatet-far-upp-till</guid>
-      <pubDate>Sun, 08 Nov 2026 06:04:00 +0200</pubDate>
-      <dc:creator>Rolf Skogling</dc:creator>
-      <category>infrastruktur</category>
-      <category>norden</category>
-      <description><![CDATA[<p>Novo Nordisk Fonden finansierer forskningsprosjektet AI4GRIDS med inntil 13,3 millioner euro (100 millioner danske kroner) over fire år, ifølge en pressemelding fra 3. november. Prosjektet ledes av Danmarks Tekniske Universitet (DTU), med Lunds universitet og NTNU som partnere, og ventes å starte i første kvartal 2027.</p>
-<p>Målet er KI-metoder for prognoser, håndtering av usikkerhet og beslutningsstøtte, slik at nettselskaper og systemoperatører kan utnytte eksisterende infrastruktur bedre når mer vind- og solkraft kobles til. Ifølge pressemeldingen skal verktøyene kunne gjøre beregninger inntil hundre ganger raskere, mennesker skal ha en overvåkende rolle, og over 30 doktorgradsstipendiater, postdoktorer og andre spesialister skal utdannes. DTU bidrar med kraftsystemer og pålitelig KI, Lund med matematisk statistikk, prognoser og regulering, og NTNU med energimarkeder, optimering og beslutningstaking under usikkerhet.</p>
-<p>For Norden … Dette er først og fremst en nordisk nyhet: tre universiteter i Danmark, Sverige og Norge samarbeider, og de norske aktørene NVE og Statnett sitter ifølge den norske versjonen av pressemeldingen i en rådgivende styringsgruppe. Svenska kraftnät og Energinet nevnes ikke. Prosjektet starter først i 2027, og pressemeldingen oppgir ingen resultater, så det er – etter vår vurdering – en satsing på metoder snarere enn på dagens køer for nettilknytning.</p>
-<p class="news-card__source">Kilde: <a href="https://www.globenewswire.com/news-release/2026/11/03/3393906/0/en/new-research-initiative-will-utilise-ai-to-optimise-nordic-energy-grid-capacity-improve-resilience-and-prepare-for-future-needs.html">Pressemelding (GlobeNewswire)</a>, <a href="https://kommunikasjon.ntb.no/pressemelding/19128148/nytt-nordisk-forskningssamarbeid-skal-styrke-fremtidens-nordiske-kraftsystem?lang=no">NTB Kommunikasjon</a></p>]]></description>
-    </item>
-    <item>
-      <title>Over 100 organisasjoner i 15 land krever stans i nye store datasentre – protester planlagt også i Danmark og Finland</title>
-      <link>https://ai-skiftet.se/no/nyheter/#dag-2026-11-08</link>
-      <guid isPermaLink="false">ai-skiftet-notis-2026-11-08-over-100-organisationer-i-15-lander-kraver-stopp</guid>
-      <pubDate>Sun, 08 Nov 2026 06:03:00 +0200</pubDate>
-      <dc:creator>Rolf Skogling</dc:creator>
-      <category>debatt</category>
-      <description><![CDATA[<p>Kampanjen Stop Dirty Data Centres, som samler over 100 organisasjoner i 15 europeiske land, planla protester mot energikrevende datasentre 6. og 7. november, ifølge Euronews. Kravet er et umiddelbart moratorium for nye storskala datasenterprosjekter på europeisk, nasjonalt og lokalt nivå inntil tydeligere regler er på plass.</p>
-<p>Ifølge Euronews var det planlagt aksjoner blant annet i Irland, Polen, Danmark, Finland, Spania, Nederland, Frankrike og Storbritannia. Kampanjen løfter fram lokale virkninger som arealbruk, vann- og energiforbruk, boliger og levekostnader; Euronews nevner også støy. Europas årlige investeringer i datasentre har ifølge Euronews økt fra 12 milliarder euro i 2020 til 25–26 milliarder euro i 2026.</p>
-<p>For Norden … Euronews nevner Danmark og Finland, men ikke Sverige eller Norge, så det går ikke an å si om noen aksjoner ble holdt her. Kravene gjelder likevel regler på nasjonalt og lokalt nivå – altså kommuner og myndigheter også i Sverige og Norge. At nye anlegg konkurrerer med industri og elektrifisering om nettkapasitet er vår vurdering, ikke noe kildene sier.</p>
-<p class="news-card__source">Kilde: <a href="https://www.euronews.com/2026/11/05/protesters-across-europe-to-call-for-freeze-on-energy-hungry-data-centres">Euronews</a></p>]]></description>
-    </item>
-    <item>
-      <title>IonQ øker omsetningen med 336 prosent til 173,8 millioner dollar – nesten halvparten kommer fra oppkjøpet SkyWater</title>
-      <link>https://ai-skiftet.se/no/nyheter/#dag-2026-11-08</link>
-      <guid isPermaLink="false">ai-skiftet-notis-2026-11-08-ionq-okar-omsattningen-med-336-procent-till-173</guid>
-      <pubDate>Sun, 08 Nov 2026 06:02:00 +0200</pubDate>
-      <dc:creator>Rolf Skogling</dc:creator>
-      <category>kvant</category>
-      <description><![CDATA[<p>Kvantebedriften IonQ la 5. november fram et tredje kvartal med en omsetning på 173,8 millioner dollar, en økning på 336 prosent fra samme kvartal i fjor, og hevet helårsprognosen til 505–515 millioner dollar. Ordrereserven (RPO) mer enn doblet seg til 1,2 milliarder dollar.</p>
-<p>Av omsetningen kom 90,3 millioner dollar fra IonQs egen plattform (opp 127 prosent) og 83,5 millioner fra kontraktsprodusenten SkyWater, som IonQ har kjøpt – veksttallet er altså sterkt påvirket av oppkjøpet. Selskapet oppga et nettoresultat på 564 millioner dollar i overskudd, men det skyldes hovedsakelig en ikke-kontant verdiendring på tegningsretter; justert EBITDA var et underskudd på 133,6 millioner dollar. Kvantedatordelen ventes å vokse 110 prosent i år, og ifølge selskapet er IonQ det eneste selskapet med ionefelleteknologi som har gått videre til trinn C i Darpas Quantum Benchmarking Initiative.</p>
-<p>For Norden … Dette er en internasjonal nyhet uten nordisk hovedaktør, og kildene nevner ingen nordiske selskaper. Tallene viser likevel hvilke ressurser en amerikansk konkurrent har: IonQ hadde 1,7 milliarder dollar i kassen ved utgangen av september, pro forma 3,7 milliarder etter en emisjon i oktober. Nordiske aktører som finske IQM og Chalmers’ kvanteforskning i WACQT jobber innen samme felt – at sammenligningen er relevant, er vår vurdering.</p>
-<p class="news-card__source">Kilde: <a href="https://thequantuminsider.com/2026/11/05/ionq-raises-revenue-forecast-as-quarterly-sales-climb-to-173-8-million/">The Quantum Insider</a>, <a href="https://ionq.com/news/ionq-announces-record-3q26-revenues-and-raises-fy2026-guidance-to-505---515-million-as-backlog-grows-to-1-2-billion">IonQ</a></p>]]></description>
-    </item>
-    <item>
-      <title>Anthropic: dataanalyse og skriving dominerer når forskere bruker Claude – 207 000 økter analysert</title>
-      <link>https://ai-skiftet.se/no/nyheter/#dag-2026-11-08</link>
-      <guid isPermaLink="false">ai-skiftet-notis-2026-11-08-anthropic-dataanalys-och-skrivande-dominerar-nar-forskare-anvander</guid>
-      <pubDate>Sun, 08 Nov 2026 06:01:00 +0200</pubDate>
-      <dc:creator>Rolf Skogling</dc:creator>
-      <category>forskning</category>
-      <description><![CDATA[<p>Anthropic publiserte 5. november studien «How researchers use Claude», som bygger på 207 049 økter fra forbrukerabonnementer mellom 2. august og 30. september: 128 914 i Claude (chat og Cowork) og 78 135 i Claude Code. Dataanalyse utgjorde 33,7 prosent av øktene i Claude og 48,1 prosent i Claude Code, mens skriving sto for 32,0 prosent i Claude.</p>
-<p>Datainnsamling (11,5 prosent av øktene i Claude) og idéarbeid (4,2 prosent) er underrepresentert sammenlignet med forskernes tid, der de utgjør henholdsvis 28,6 og 7,1 prosent. Datavitenskap er 4,3 prosent av verdens forskere, men 32,7 prosent av øktene i Claude Code. Anthropic regner også på scenarier: med dagens evner og bred bruk kan KI ta over 27–52 prosent av forskningstiden (median 38) og gi akselerasjon på omtrent 1,35 til 2,0 ganger avhengig av fagfelt. Scenariene beskrives som illustrative, ikke som prognoser, og spørreundersøkelsen (528 forskere) ble rekruttert blant søkere til Anthropics støtteordninger, så utvalget heller mot tunge KI-brukere.</p>
-<p>For Norden … Studien har ingen fordeling per land og nevner ingen nordiske læresteder. Forskergrupper ved for eksempel KTH, Chalmers, Karolinska, NTNU og UiO kan likevel sammenligne mønsteret med sin egen bruk: ifølge studien brukes verktøyene mest til analyse og skriving, mens datainnsamling og idéarbeid er underrepresentert sammenlignet med hvordan forskere fordeler tiden sin. Hvor godt dette stemmer for nordisk forskning, går ikke an å lese ut av materialet.</p>
-<p class="news-card__source">Kilde: <a href="https://www.anthropic.com/research/how-researchers-use-claude">Anthropic</a>, <a href="https://fourweekmba.com/ai-anthropic-studied-207049-science-sessions-data-work-leads/">FourWeekMBA</a></p>]]></description>
     </item>
   </channel>
 </rss>
