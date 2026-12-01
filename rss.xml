@@ -7,8 +7,57 @@
     <description>Daglig bevakning av AI-utvecklingen med nordisk vinkel: modeller, forskning, fysisk AI, hardvara, kvant, arbetsmarknad, reglering och debatt.</description>
     <language>sv-SE</language>
     <copyright>© 2026 Rolf Skogling</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 09:35:06 +0200</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:40:55 +0200</lastBuildDate>
     <generator>tools/feeds/build_news_rss.py</generator>
+    <item>
+      <title>Mistral släpper Clipstral – öppen modell som söker i bild, video och flerspråkig text</title>
+      <link>https://ai-skiftet.se/nyheter/#dag-2026-12-01</link>
+      <guid isPermaLink="false">ai-skiftet-notis-2026-12-01-mistral-slapper-clipstral-oppen-modell-som-soker-i</guid>
+      <pubDate>Tue, 01 Dec 2026 06:04:00 +0200</pubDate>
+      <dc:creator>Rolf Skogling</dc:creator>
+      <category>modeller</category>
+      <description><![CDATA[<p>Franska Mistral presenterade den 30 november Mistral Multimodal Embed, även kallad Clipstral: en inbäddningsmodell med omkring 1,2 miljarder parametrar och öppna vikter som hanterar bilder, video och flerspråkig text. Modellen genererar inga svar utan används för att hitta, sortera och jämföra innehåll, till exempel i bildsök, klassificering och dubblettkontroll.</p>
+<p>Enligt Superpower Daily, som bygger på Mistrals egna uppgifter, består modellen av en bildkodare på 409 miljoner parametrar, en videokodare på 50 miljoner och en textkodare på 783 miljoner, och vikter och inferenskod släpps under Apache 2.0-licens på Hugging Face. Mistral har själv jämfört modellen med 14 andra öppna kodare i 37 testsviter och uppger 80,2 procent i genomsnittlig träffsäkerhet på första träffen (recall@1) för bildsökning och 64,0 procent för videosökning. Resultaten är bolagets egna och inte oberoende granskade, och Mistral leder inte överallt: den större Qwen3-VL-Embedding på 8 miljarder parametrar får högre sökresultat, och i bildklassificering ligger PE-Core-G före med 81,6 procent mot 79,2.</p>
+<p>För Norden är det licensen och storleken som gör skillnad. En modell av den här storleken med öppna vikter kan köras i egen drift, vilket är relevant för arkiv, bibliotek och myndigheter som vill behålla bildmaterial hos sig själva – till exempel Riksarkivet, Kungliga biblioteket och Nasjonalbiblioteket i Oslo, eller mediehus som SVT och NRK med stora videoarkiv. Mistrals egna tester omfattar 36 språk i bildtextsviten XM3600, men Superpower Daily redovisar inga separata siffror för svenska eller norska – det får den som vill använda modellen mäta själv.</p>
+<p class="news-card__source">Källa: <a href="https://mistral.ai/news/mistral-multimodal-embed/">Mistral</a>, <a href="https://superpowerdaily.com/posts/mistral-releases-an-open-model-for-searching-images-videos-and-multilingual-text">Superpower Daily</a></p>]]></description>
+    </item>
+    <item>
+      <title>Anthropic skjuter upp nästa frontmodell minst sex veckor – OpenAI svarar med eget förslag</title>
+      <link>https://ai-skiftet.se/nyheter/#dag-2026-12-01</link>
+      <guid isPermaLink="false">ai-skiftet-notis-2026-12-01-anthropic-skjuter-upp-nasta-frontmodell-minst-sex-veckor</guid>
+      <pubDate>Tue, 01 Dec 2026 06:03:00 +0200</pubDate>
+      <dc:creator>Rolf Skogling</dc:creator>
+      <category>debatt</category>
+      <description><![CDATA[<p>Anthropic skjuter upp förträningen av sin nästa frontmodell med minst sex veckor, från november till januari. Det skriver vd Dario Amodei i en essä publicerad den 30 november, där han också föreslår lagstiftning som ska bromsa utvecklingen vid forskningsfronten. Enligt Amodei utlöstes beslutet inte av någon enskild incident; syftet är att höja skyddet av modellvikterna och kvaliteten i arbetet med att få modellerna att bete sig som avsett. Modellen namnges inte.</p>
+<p>Enligt TechCrunch har över 100 tekniska medarbetare flyttats till projekt inom säkerhet, övervakning och skydd, och bolaget ska på prov vänta två veckor innan en nytränad frontmodell används i forskningen på nästa. Bland lagförslagen finns obligatoriska stopp för modeller som når vissa förmågetrösklar utan motsvarande skydd, inbäddade granskare med insyn i nivå med de anställdas och en väntetid på 60–90 dagar innan en avsevärt starkare modell får användas för att förbättra kommande modeller. Några timmar senare publicerade OpenAI:s Sam Altman och Greg Brockman ett eget inlägg om gemensamma säkerhetsstandarder, med gränser som ska flyttas i takt med att säkerhetsmetoderna blir bättre – men enligt TechCrunch utan mekanism för efterlevnad och utan att nämna någon roll för staten. Kritik finns redan: Charlie Bullock vid LawAI skriver på X att Anthropics lobbyarbete stämmer med ett bolag som vill rusa mot självförbättrande AI med så lite tillsyn som möjligt från demokratiskt ansvariga organ.</p>
+<p>För Norden är det lagförslagen som väger tyngst, inte förseningen. Förslagen gäller amerikansk federal lagstiftning, men de berörda bolagen levererar modeller som svenska och norska myndigheter, banker och industriföretag bygger på, och EU:s AI-förordning innehåller ingen motsvarande regel om väntetid innan en modell används för att utveckla sin efterföljare. I Norge ska expertgruppen under Olav Lysne, som utreder om tekniken kan skada grundläggande nationella intressen, ge underlag till regeringens nya nationella AI-strategi.</p>
+<p class="news-card__source">Källa: <a href="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/">TechCrunch (Anthropic)</a>, <a href="https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/">TechCrunch (OpenAI)</a>, <a href="https://www.startupdaily.net/topic/artificial-intelligence-machine-learning/anthropics-next-ai-model-delayed-until-january-over-safety-worries/">Reuters via Startup Daily</a>, <a href="https://openai.com/index/people-must-remain-in-control-of-the-future">OpenAI</a>, <a href="https://www.digi.no/sikkerhet/lysne-far-hasteoppdrag-om-ki-trusler/7184201">Digi.no</a></p>]]></description>
+    </item>
+    <item>
+      <title>Danska riktlinjer: generativ AI i undervisningen tidigast i årskurs 7–9</title>
+      <link>https://ai-skiftet.se/nyheter/#dag-2026-12-01</link>
+      <guid isPermaLink="false">ai-skiftet-notis-2026-12-01-danska-riktlinjer-generativ-ai-i-undervisningen-tidigast-i</guid>
+      <pubDate>Tue, 01 Dec 2026 06:02:00 +0200</pubDate>
+      <dc:creator>Rolf Skogling</dc:creator>
+      <category>reglering</category>
+      <category>norden</category>
+      <description><![CDATA[<p>Undervisningen i den danska grundskolan bör som utgångspunkt ske utan generativ AI. Det är den första av tre nationella riktlinjer som undervisningsminister Magnus Heunicke (S) presenterade den 25 november i regeringens andra snabbpaket om AI i skolan. Elever på mellanstadiet och högstadiet bör få lära sig om tekniken, men undervisning med generativ AI bör förekomma tidigast i årskurs 7–9 och bara när den främjar lärandet i ämnet.</p>
+<p>Riktlinjerna är rekommendationer och inte lagkrav, och de riktar sig till den kommunala grundskolan – fristående grundskolor avgör själva. I förskoleklass till årskurs 3 bör undervisningen enligt facktidningen Folkeskolen alltid vara fri från generativ AI. Digitala hjälpmedel för elever med till exempel dyslexi omfattas enligt ministeriet inte. Underlaget är Grundskolepanel 2026 med över 12 000 elever: 44 procent av eleverna i årskurs 6 och 8 använder generativ AI till skolarbete, och av dem använder 23 procent den för att få svaret utan att själva lösa uppgiften. Bara 29 procent av skolledarna uppger att skolan har gemensamma riktlinjer för AI. De danska privatskolornas organisation invänder att förbud inte skapar kompetens.</p>
+<p>För Norden innebär det att Danmark går i samma riktning som Norge, där regeringen sedan i somras har en nationell rekommendation om att elever i årskurs 1–7 i huvudsak inte ska ges tillgång till generativ AI, medan Sverige saknar nationella riktlinjer. SVT rapporterade i november att svenska lärare efterlyser tydligare regler och att det inte finns några nationella riktlinjer för AI i skolan; utbildningsminister Simona Mohamsson (L) avböjde intervju med hänvisning till att regeringen är en övergångsregering. För svenska kommuner och fristående huvudmän betyder det att frågan tills vidare avgörs skola för skola.</p>
+<p class="news-card__source">Källa: <a href="https://via.ritzau.dk/pressemeddelelse/15308741/strakspakke-2-undervisning-i-grundskolen-bor-forega-uden-generativ-ai?publisherId=13559324&amp;lang=da">Undervisningsministeriet</a>, <a href="https://www.folkeskolen.dk/regeringen-er-klar-med-tre-nye-nationale-retningslinjer-for-ai-i-skolen/">Folkeskolen</a>, <a href="https://www.lovguiden.dk/det-offentlige/boerne-og-undervisningsministeriet/2026-11-25-nye-retningslinjer-grundskolen-boer-som-udgangspunkt-undervise-uden-generativ-ai">Lovguiden</a>, <a href="https://privateskoler.dk/nyheder/nye-nationale-ai-retningslinjer-gaelder-ikke-for-frie-grundskoler/">Privateskoler.dk</a>, <a href="https://www.svt.se/nyheter/inrikes/larare-efterlyser-tydligare-regler-kring-ai-i-skolan">SVT</a>, <a href="https://www.regjeringen.no/no/aktuelt/kunstig-intelligens-skal-i-all-hovedsak-ikke-brukes-i-barneskolen/id3166807/">Regjeringen.no</a></p>]]></description>
+    </item>
+    <item>
+      <title>Den 2 december löper EU:s frist ut för maskinläsbar märkning av AI-genererat innehåll</title>
+      <link>https://ai-skiftet.se/nyheter/#dag-2026-12-01</link>
+      <guid isPermaLink="false">ai-skiftet-notis-2026-12-01-den-2-december-loper-eu-s-frist-ut</guid>
+      <pubDate>Tue, 01 Dec 2026 06:01:00 +0200</pubDate>
+      <dc:creator>Rolf Skogling</dc:creator>
+      <category>reglering</category>
+      <description><![CDATA[<p>Den 2 december löper övergångstiden ut för generativa AI-system som fanns på EU-marknaden före den 2 augusti 2026. Senast då ska även de märka sitt innehåll i maskinläsbar form, så att det går att upptäcka att det är artificiellt framställt. Kravet följer av artikel 50.2 i EU:s AI-förordning och riktar sig till leverantörerna av systemen.</p>
+<p>Lösningarna ska enligt EU-kommissionen vara verkningsfulla, interoperabla, robusta och tillförlitliga, så långt det är tekniskt möjligt. Kommissionens frivilliga uppförandekod från den 10 juni beskriver hur det kan göras, och den som skrivit under får lättare att visa att kraven uppfylls. Övriga transparenskrav har gällt utan övergångstid sedan den 2 augusti, bland annat att den som pratar med en chattbot ska få veta det och att deepfakes ska märkas av den som publicerar dem. Den som misstänker bristfällig märkning kan enligt Finlands tillsynsmyndighet Traficom anmäla det dit.</p>
+<p>För Norden ser tillsynen olika ut. I Sverige gav regeringen i juni Post- och telestyrelsen ansvaret för tillsynen över märkningskravet och rollen som nationell kontaktpunkt, medan Integritetsskyddsmyndigheten fick transparenskraven för känsloigenkänning och biometrisk kategorisering – men uppdraget är tidsbegränsat och löper till den 31 december 2026. I Finland har Traficom haft vägledning ute sedan augusti.</p>
+<p class="news-card__source">Källa: <a href="https://digital-strategy.ec.europa.eu/sv/faqs/code-practice-transparency-ai-generated-content">EU-kommissionen</a>, <a href="https://traficom.fi/en/news/more-transparency-now-required-when-ai-used-traficom-published-guidance-new-obligations">Traficom</a>, <a href="https://regeringen.se/contentassets/0377f932c1b74404895c0bbdaa5abb08/uppdrag-att-vara-nationella-behoriga-myndigheter-enligt-ai-forordningen.pdf">Regeringen</a></p>]]></description>
+    </item>
     <item>
       <title>Kryptografer bildar granskningsgrupp medan ryktet om knäckt RSA saknar belägg</title>
       <link>https://ai-skiftet.se/nyheter/#dag-2026-11-30</link>
@@ -927,55 +976,6 @@
 <p>Tencent uppger att hallucinationsgraden sjunkit från 12,95 till 7,2 procent och att fel från obelagda antaganden minskat från 23,1 till 5,6 procent jämfört med förhandsversionen. Bolaget säger att material om att utnyttja sårbarheter hölls utanför träningen och att modellen är sämre än ledande modeller på att utforma biologiska experiment. Alla siffror är Tencents egna interna mätningar. API-priset är cirka 0,90 dollar per miljon indatatokens och 2,70 dollar per miljon utdatatokens. Tencents AI-chefsforskare Yao Shunyu varnade i lördags vid ett evenemang i Hongkong, enligt South China Morning Post, för att AI-modeller snart kan orsaka skada inom biologi och sade att biologirisker kan bli svårare att hantera än cyberrisker.</p>
 <p>För Norden … är det de öppna vikterna som avgör. Svenska och norska företag kan redan nå Hy4 via förmedlingstjänster som OpenRouter, där trafiken enligt modellsidan går till Tencent Cloud, och en kinesisk modell väcker frågor hos säkerhetskänsliga aktörer som Saab och Kongsberg, och dataflöden till kinesiska molntjänster är en GDPR-fråga för IMY och Datatilsynet. Först när slutversionens vikter och säkerhetsrapport finns går det att köra modellen lokalt och granska den.</p>
 <p class="news-card__source">Källa: <a href="https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/">Tencent</a>, <a href="https://thenextweb.com/news/tencent-yao-shunyu-ai-biology-risk-hy4">The Next Web</a></p>]]></description>
-    </item>
-    <item>
-      <title>IMY granskar Arbetsförmedlingens AI-stöd för vilka arbetssökande som ska få insatser</title>
-      <link>https://ai-skiftet.se/nyheter/#dag-2026-11-09</link>
-      <guid isPermaLink="false">ai-skiftet-notis-2026-11-09-imy-granskar-arbetsformedlingens-ai-stod-for-vilka-arbetssokande</guid>
-      <pubDate>Mon, 09 Nov 2026 06:04:00 +0200</pubDate>
-      <dc:creator>Rolf Skogling</dc:creator>
-      <category>reglering</category>
-      <category>norden</category>
-      <description><![CDATA[<p>Integritetsskyddsmyndigheten (IMY) har inlett en granskning av ett AI-system som Arbetsförmedlingen använder. Systemet är ett statistiskt beslutsstöd som handläggare använder för att bedöma om en arbetssökande ska delta i arbetsmarknadsprogrammet Rusta och matcha.</p>
-<p>IMY ska undersöka hur systemet fungerar, hur Arbetsförmedlingen informerar arbetssökande om behandlingen av deras personuppgifter, om behandlingen är laglig och nödvändig och om systemet innebär automatiserat beslutsfattande. Granskningen följer på tips till IMY och medierapportering, och myndigheten räknar AI i offentlig sektor som ett prioriterat tillsynsområde 2026. Enhetschefen Linn Sandmark säger att det är viktigt att arbetssökande förstår hur deras personuppgifter hanteras när AI används. Något bemötande från Arbetsförmedlingen redovisas inte i Computer Swedens artikel, och inga tidsgränser för granskningen har angetts.</p>
-<p>För Norden … Det här är en svensk tillsynsfråga: granskningen prövar hur dataskyddsreglerna om automatiserat beslutsfattande tillämpas när AI stödjer offentliga beslut om människors väg till arbete eller studier. Utfallet kan bli en referenspunkt för andra svenska myndigheter, men IMY har inte sagt vad granskningen kan leda till, så det är för tidigt att dra slutsatser om själva systemet.</p>
-<p class="news-card__source">Källa: <a href="https://www.imy.se/nyheter/imy-granskar-arbetsformedlingens-ai-system-for-arbetssokande/">IMY</a>, <a href="https://computersweden.se/article/4245742/imy-granskar-arbetsformedlingens-ai-system.html">Computer Sweden</a></p>]]></description>
-    </item>
-    <item>
-      <title>Microchip: AI-köpare har ”tagit över hela fabriken” – ledtider för standardchip upp till 32 veckor</title>
-      <link>https://ai-skiftet.se/nyheter/#dag-2026-11-09</link>
-      <guid isPermaLink="false">ai-skiftet-notis-2026-11-09-microchip-ai-kopare-har-tagit-over-hela-fabriken</guid>
-      <pubDate>Mon, 09 Nov 2026 06:03:00 +0200</pubDate>
-      <dc:creator>Rolf Skogling</dc:creator>
-      <category>hardvara</category>
-      <description><![CDATA[<p>Chiptillverkaren Microchip redovisade den 5 november en omsättning på 1,62 miljarder dollar för septemberkvartalet, upp 42,2 procent på ett år, men aktien föll efter rapporten, och prognosen för decemberkvartalet låg under analytikernas förväntningar. Enligt 247WallSt föll aktien 10 procent den 6 november.</p>
-<p>VD Steve Sanghi sa enligt 247WallSt:s referat att AI-bolagen ”kom in och tog över hela fabriken”: datacenterköpare har lagt beslag på kapacitet hos externa monterings- och testhus, och ledtiderna för standardprodukter har ökat från 4–8 veckor till 6–32 veckor. Att flytta tillverkning till andra leverantörer eller internt tar enligt Sanghi omkring sex månader, och Sanghi väntar sig att de flesta stora gjuterier och testhus höjer priserna runt januari. Microchips datacentersegment passerade 250 miljoner dollar i kvartalet.</p>
-<p>För Norden … Enligt StockStory drevs tillväxten av industri- och datacentertillämpningar, och industribolag som Ericsson, Volvo, Saab och Kongsberg har komponentinköp som kan påverkas av längre ledtider. De prishöjningar som väntas runt januari gäller gjuterier och testhus, och Microchip säger att bolaget tills vidare tar kostnaden själv. Inget av bolagen har kommenterat Microchips besked, och uppgifterna om ledtider och prishöjningar kommer från ett enda referat av VD:ns kommentarer.</p>
-<p class="news-card__source">Källa: <a href="https://247wallst.com/investing/2026/11/07/the-chip-shortage-is-back-and-microchip-says-ai-customers-are-crowding-everyone-out/">247WallSt</a>, <a href="https://stockstory.org/us/stocks/nasdaq/mchp/news/earnings/microchip-technology-nasdaqmchp-exceeds-q3-expectations-but-stock-drops">StockStory</a></p>]]></description>
-    </item>
-    <item>
-      <title>Grok-API vattenmärker text som standard från 7 november – med hänvisning till EU:s AI-förordning</title>
-      <link>https://ai-skiftet.se/nyheter/#dag-2026-11-09</link>
-      <guid isPermaLink="false">ai-skiftet-notis-2026-11-09-grok-api-vattenmarker-text-som-standard-fran-7</guid>
-      <pubDate>Mon, 09 Nov 2026 06:02:00 +0200</pubDate>
-      <dc:creator>Rolf Skogling</dc:creator>
-      <category>modeller</category>
-      <description><![CDATA[<p>Från och med den 7 november 2026 bär svar från sju Grok-modeller i SpaceXSI:s (tidigare xAI) API en osynlig, statistisk vattenmärkning, och funktionen är påslagen som standard. Det gäller grok-4.7, 4.6, 4.5 och 4.3 samt tre varianter av grok-4.20.</p>
-<p>Enligt bolagets dokumentation görs märkningen för att följa EU:s AI-förordning, och den gäller alla API-ändpunkter, även regionala. Detektionen svarar ”vattenmärkt”, ”inte vattenmärkt” eller ”osäker”, och svarshuvudet x-watermark visar om ett svar är märkt. Teamadministratörer kan stänga av märkningen per modell i konsolen, men vissa modeller kan vara låsta i påslaget läge, och åtkomst till detektions-API:t ges efter ansökan. Hur träffsäker detektionen är framgår inte av de uppgifter som publicerats.</p>
-<p>För Norden … Svenska och norska utvecklare som bygger tjänster på Grok-API:t får märkningen på sina utdata automatiskt. Enligt dokumentationen måste administratören vid avstängning intyga att ett undantag enligt tillämplig lag gäller. För tillsynsmyndigheter som IMY och Datatilsynet är det ett tidigt exempel på hur kraven på märkning av syntetiskt innehåll tolkas i praktiken, men det är en leverantörs egen tolkning och inget besked från EU-kommissionen.</p>
-<p class="news-card__source">Källa: <a href="https://docs.x.ai/developers/advanced-api-usage/watermarking">xAI Docs</a>, <a href="https://www.datastudios.org/post/grok-api-invisible-text-watermarking-default-november-7-eu-ai-act">Datastudios</a></p>]]></description>
-    </item>
-    <item>
-      <title>Y Combinator-bolaget Theseus visar hjulburen robot som fyller butikshyllor på natten</title>
-      <link>https://ai-skiftet.se/nyheter/#dag-2026-11-09</link>
-      <guid isPermaLink="false">ai-skiftet-notis-2026-11-09-y-combinator-bolaget-theseus-visar-hjulburen-robot-som</guid>
-      <pubDate>Mon, 09 Nov 2026 06:01:00 +0200</pubDate>
-      <dc:creator>Rolf Skogling</dc:creator>
-      <category>fysisk-ai</category>
-      <description><![CDATA[<p>Theseus Robotics, en startup i Y Combinators höstbatch 2026, presenterade den 7 november roboten Theo, ett hjulburet system med två armar som fyller på butikshyllor nattetid och plockar e-handelsbeställningar på dagen.</p>
-<p>Enligt bolaget fungerar roboten i befintliga butiker utan ombyggnad och ska säljas med månadsbetalning. Pilotprojekt hos återförsäljare planeras till 2027 och källan nämner ingen finansiering. Prestandauppgifterna kommer från bolaget självt och har inte granskats oberoende, och det återstår att visa att roboten kan placera varor tillförlitligt utan ständig fjärrhjälp. Uppgifterna bygger på bolagets eget inlägg på X, återgivet av RuntimeWire.</p>
-<p>För Norden … Nattpåfyllning är en kostnadspost för dagligvarukedjor som ICA, Coop, NorgesGruppen och Rema 1000, men inga nordiska piloter har annonserats. Norskgrundade 1X Technologies bygger humanoider och danska Universal Robots arbetar med industri- och lagerrobotik, så frågan om hur robotar ska klara butiksgolvet är relevant för nordisk robotindustri om Theseus pilotresultat 2027 håller.</p>
-<p class="news-card__source">Källa: <a href="https://runtimewire.com/article/theseus-robotics-supermarket-humanoids-overnight-restocking">RuntimeWire</a></p>]]></description>
     </item>
   </channel>
 </rss>
