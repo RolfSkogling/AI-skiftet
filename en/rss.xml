@@ -7,8 +7,45 @@
     <description>Daily coverage of AI from a Nordic vantage point: models, research, physical AI, hardware, quantum, labour market, regulation and debate.</description>
     <language>en</language>
     <copyright>© 2026 Rolf Skogling</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 05:32:00 +0200</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:28:11 +0200</lastBuildDate>
     <generator>tools/feeds/build_news_rss.py</generator>
+    <item>
+      <title>OpenAI lets ChatGPT end conversations and pause accounts over signs of fixation on violence</title>
+      <link>https://ai-skiftet.se/en/nyheter/#dag-2026-12-10</link>
+      <guid isPermaLink="false">ai-skiftet-notis-2026-12-10-openai-later-chatgpt-avsluta-samtal-och-pausa-konton</guid>
+      <pubDate>Thu, 10 Dec 2026 06:03:00 +0200</pubDate>
+      <dc:creator>Rolf Skogling</dc:creator>
+      <category>debatt</category>
+      <description><![CDATA[<p>OpenAI on Wednesday, December 9, announced new interventions in ChatGPT for users who appear to be fixated on violence. The chatbot first shows a warning, can then end the conversation so that the user can no longer access it, and if the pattern recurs across several conversations the account may be paused for 24 hours. For the most serious violations the account can be permanently deactivated, and imminent threats may be referred to law enforcement.</p>
+<p>The measures were developed together with Moonshot, an organization that works on online safety and violence prevention. According to OpenAI, discussing violence is not in itself a reason to end a chat; the interventions target a persistent and concerning interest. The company says that about 60 percent of the accounts that qualified for expert review would have received a warning, an ended conversation or a pause before that review, and that accounts with the protections enabled sent 43 percent fewer messages indicating a risk of harm to others. The figures are OpenAI’s own and have not been independently reviewed. Parents with linked teen accounts may receive a safety notification but cannot see the conversations. The background includes the criticism after the mass shooting in Tumbler Ridge, Canada, where OpenAI, according to reports relayed by Engadget, banned the suspect’s account without notifying the authorities.</p>
+<p>For the Nordic countries the change applies directly. According to OpenAI’s help page, the interventions are rolling out gradually for personal ChatGPT accounts worldwide, but not for business and education accounts. Swedish and Norwegian universities that use ChatGPT Edu are therefore not affected, while students and pupils with private accounts are. OpenAI does not report how accurate the assessment is in Swedish, Norwegian or other smaller languages. Automated assessments of conversation content that lead to suspension may fall under the General Data Protection Regulation’s rules on automated decisions, which IMY in Sweden and Datatilsynet in Norway supervise. Anyone who is temporarily suspended can appeal by following the instructions in the suspension email.</p>
+<p class="news-card__source">Source: <a href="https://openai.com/index/violence-interventions-in-chatgpt/">OpenAI</a>, <a href="https://help.openai.com/en/articles/20001424">OpenAI Help Center</a>, <a href="https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html">CNBC</a>, <a href="https://www.engadget.com/2218076/openai-notify-parents-teen-banned-chatgpt-violence/">Engadget</a></p>]]></description>
+    </item>
+    <item>
+      <title>EQT-backed EdgeConneX to build three-billion-euro data center campus in Vaasa, Finland</title>
+      <link>https://ai-skiftet.se/en/nyheter/#dag-2026-12-10</link>
+      <guid isPermaLink="false">ai-skiftet-notis-2026-12-10-eqt-stodda-edgeconnex-bygger-datacenter-for-tre-miljarder</guid>
+      <pubDate>Thu, 10 Dec 2026 06:02:00 +0200</pubDate>
+      <dc:creator>Rolf Skogling</dc:creator>
+      <category>infrastruktur</category>
+      <category>norden</category>
+      <description><![CDATA[<p>Data center company EdgeConneX announced on Wednesday, December 9, that it will invest about three billion euros in a data center campus in Vaasa on Finland’s west coast. It is the company’s first site in Finland. Construction began in the second quarter of 2026, and capacity is to come online in stages during 2028 and 2029.</p>
+<p>The facility is located in the GigaVaasa industrial area and will, according to the company, serve AI, cloud services and high-performance computing. At full operation it is expected to provide about 250 direct and about 400 indirect jobs. EdgeConneX has not stated a total power capacity. According to the Swedish trade publication Infrastrukturnyheter, which cites a regional government document, the first phase comprises 200 megawatts in two buildings. No customer has been named, and reuse of waste heat, possibly for district heating, is being explored but has not been agreed. Vaasa’s mayor, Tomas Häyry, says data centers fit the local energy cluster.</p>
+<p>For the Nordic countries this is yet another large flow of capital into Nordic power and land. EdgeConneX is backed by Sweden’s EQT and has previously announced plans for sites in both Sweden and Norway. The news comes the week after Svenska kraftnät, the Swedish grid operator, paused decisions on new large grid connections until mid-2027 and five parties in the Storting, Norway’s parliament, agreed to study a licensing scheme for data centers. For Swedish and Norwegian municipalities competing for the same kind of investments, grid capacity and permits become decisive.</p>
+<p class="news-card__source">Source: <a href="https://www.infrastrukturnyheter.se/20261209/34000/eqt-stodda-edgeconnex-satsar-tre-miljarder-euro-i-vasa">Infrastrukturnyheter</a>, <a href="https://www.byteseu.com/2576998/">Bytes Europe</a></p>]]></description>
+    </item>
+    <item>
+      <title>Anthropic study: researchers with Claude Code started more projects but did not put out more papers</title>
+      <link>https://ai-skiftet.se/en/nyheter/#dag-2026-12-10</link>
+      <guid isPermaLink="false">ai-skiftet-notis-2026-12-10-anthropic-studie-forskare-med-claude-code-startade-fler</guid>
+      <pubDate>Thu, 10 Dec 2026 06:01:00 +0200</pubDate>
+      <dc:creator>Rolf Skogling</dc:creator>
+      <category>forskning</category>
+      <description><![CDATA[<p>Social scientists who were given free access to the coding agent Claude Code started 14 percent more empirical research projects than a control group, but did not put out significantly more papers. That is the finding of a randomized trial that Anthropic published on Monday, December 7. Of 960 quantitative social scientists in the United States and Canada, 400 were randomly assigned two months of free access, while 560 formed the control group.</p>
+<p>The trial ran from March to October 2026, and outcomes and models were preregistered. After six months, the number of submitted papers and posted working papers was four percent higher in the treatment group, a difference that is not statistically significant. Quality did not differ either, as measured by an automated assessment carried out by Anthropic’s own model Claude Opus 5.5 – a method that the authors themselves write does not capture every dimension of quality. The treatment group used AI more often than the control group for data cleaning, analysis and coding, and robustness checks, and participants pointed to data availability and writing, not code, as the key obstacles. The study began as a research project at MIT, and Anthropic provided accounts and tokens; the company is thus evaluating its own product.</p>
+<p>For the Nordic countries the result is a rare piece of randomized evidence in the debate on AI in research. For the Swedish Research Council, the Research Council of Norway and universities such as KTH, Chalmers, UiO and NTNU, which are considering how AI tools should be used in research, the study suggests that licenses alone do not yield more publications within six months. The participants were North American, and how well the results transfer to Nordic research environments has not been studied. Khrono recently reported that the Research Council of Norway’s own background material on AI in research was written with extensive AI assistance.</p>
+<p class="news-card__source">Source: <a href="https://www.anthropic.com/research/social-science-rct">Anthropic</a>, <a href="https://thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers">The Next Web</a></p>]]></description>
+    </item>
     <item>
       <title>Google releases image model Nano Banana 3 – edits individual objects and splits images into layers</title>
       <link>https://ai-skiftet.se/en/nyheter/#dag-2026-12-09</link>
@@ -990,55 +1027,6 @@
 <p>According to Alibaba's own measurements, Qwen4-Max uses up to 35 percent fewer tokens than its predecessor Qwen3.8-Max and cuts the average cost per task by about 60 percent in the company's own Work360 test; the figures have not been independently reviewed. The price is listed at $1.50 per million input tokens and $4.50 per million output tokens, with differences between regions. The model's weights are not being released, but Alibaba says smaller open-weight Qwen4 models will follow.</p>
 <p>For the Nordics … the difference between the flagship and the promised smaller models is what matters. Alibaba has released many earlier Qwen models with open weights that can be run on one's own servers, but the Max models – now Qwen4-Max – have only been available through Alibaba's cloud. For Swedish and Norwegian authorities and companies, using it therefore becomes a question of handing data to a Chinese cloud provider, something to be assessed under the GDPR with IMY and Datatilsynet as supervisory authorities. The smaller open-weight models are the ones that could be relevant for self-hosting, for example at AI Sweden or Norwegian universities.</p>
 <p class="news-card__source">Sources: <a href="https://siliconangle.com/2026/11/16/alibaba-launches-qwen4-max-with-training-attention-optimizations/">SiliconANGLE</a>, <a href="https://casrai.org/news/alibaba-qwen4-max-general-release-million-token-context-2026">CASRAI</a></p>]]></description>
-    </item>
-    <item>
-      <title>All US flights grounded days after the FAA took its SMART AI tool nationwide</title>
-      <link>https://ai-skiftet.se/en/nyheter/#dag-2026-11-16</link>
-      <guid isPermaLink="false">ai-skiftet-notis-2026-11-16-alla-flyg-i-usa-stoppades-pa-marken-dagar</guid>
-      <pubDate>Mon, 16 Nov 2026 06:04:00 +0200</pubDate>
-      <dc:creator>Rolf Skogling</dc:creator>
-      <category>infrastruktur</category>
-      <description><![CDATA[<p>The US Federal Aviation Administration halted all departures nationwide for several hours on Friday, November 13, three days after announcing that its AI tool SMART would be used at all 22 regional air route traffic control centers. According to KRON4, it was only the third time the FAA has issued a nationwide ground stop; the previous ones came after the terrorist attacks of September 11, 2001, when the entire airspace was closed, and when the NOTAM system failed in January 2023, halting all departures.</p>
-<p>The FAA has attributed the stop to communication problems at its control centers. Transportation Secretary Sean Duffy says SMART played no role in the stop, and its supplier, Air Space Intelligence, also denies any connection. SMART combines around 200 data streams and suggests reroutes that local air traffic managers decide whether to follow. The cause has not yet been officially established.</p>
-<p>For the Nordics … the lesson is that an AI support tool cannot be assessed separately from the network it runs on. Sweden’s LFV and Norway’s Avinor have both moved air traffic control for several airports to remote towers – LFV controls airports from Sundsvall and Avinor from Bodø – which makes telecom and data links as safety-critical as the systems built on top of them. Whether or not SMART is cleared, the incident shows that new, data-intensive tools have to be tested against the older infrastructure they are plugged into, a matter for the Swedish Transport Agency and the Norwegian Civil Aviation Authority, which supervise air navigation services.</p>
-<p class="news-card__source">Source: <a href="https://thehill.com/policy/transportation/6220416-faa-smart-ai-ground-stop-denial/">The Hill</a>, <a href="https://www.washingtontimes.com/news/2026/nov/13/faa-expanded-ai-air-traffic-tool-centers-days-nationwide-ground-stop/">The Washington Times</a>, <a href="https://www.yahoo.com/news/us/articles/nationwide-ground-stop-happened-just-225837585.html">KRON4/Yahoo News</a>, <a href="https://aerotime.aero/articles/faa-smart-air-traffic-tool-22-en-route-centers">AeroTime</a></p>]]></description>
-    </item>
-    <item>
-      <title>OpenAI disbands its standalone robotics team as general models take over robot control</title>
-      <link>https://ai-skiftet.se/en/nyheter/#dag-2026-11-16</link>
-      <guid isPermaLink="false">ai-skiftet-notis-2026-11-16-openai-lagger-ned-sitt-fristaende-robotteam-allmanna-modeller</guid>
-      <pubDate>Mon, 16 Nov 2026 06:03:00 +0200</pubDate>
-      <dc:creator>Rolf Skogling</dc:creator>
-      <category>fysisk-ai</category>
-      <description><![CDATA[<p>OpenAI has dissolved its standalone robotics team and reassigned its researchers, the company confirmed to Fortune on November 13. The researchers are moving to the main research organization under Chief Research Officer Mark Chen, while the applied robotics and hardware teams join Greg Brockman’s Applied organization.</p>
-<p>OpenAI has shut down a robotics group before. It was closed in 2020, citing a lack of robot data, and a new team was built in 2024. The rationale now is that the company believes general-purpose models such as GPT-6 Astra can control robots directly: in an Nvidia study, an Astra-powered agent reached a 74.8 percent success rate on simulated manipulation tasks, against 51 percent for the best specialized models. OpenAI says robotics remains central and that Sam Altman is aiming for a first public demonstration of its own humanoid in 2027. Russ Tedrake, an MIT professor and chief executive of the robotics company Walden Robotics, counters that robotics companies hold an edge in experience from real-world deployment.</p>
-<p>For the Nordics … the decision chiefly concerns 1X Technologies, the humanoid company with roots in Norway that received funding from the OpenAI Startup Fund in 2023. If general models become the brains of robots, competition shifts from in-house robot models to hardware, safety and real-world deployment data – an area where Danish-founded companies such as Universal Robots and MiR, now owned by US-based Teradyne, have a large installed base. For research groups at NTNU and Sintef and for WASP-funded robotics groups in Sweden, the question of what to build themselves and what to adopt as a foundation model becomes more pressing.</p>
-<p class="news-card__source">Source: <a href="https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots/">Fortune</a>, <a href="https://the-decoder.com/openai-reassigns-robotics-researchers-to-other-teams-as-general-purpose-models-might-make-specialized-robotics-ai-unnecessary/">The Decoder</a></p>]]></description>
-    </item>
-    <item>
-      <title>Claude helped a Helsinki researcher map 663 theorems in Kurt Gödel’s shorthand notebooks</title>
-      <link>https://ai-skiftet.se/en/nyheter/#dag-2026-11-16</link>
-      <guid isPermaLink="false">ai-skiftet-notis-2026-11-16-claude-hjalpte-helsingforsforskare-att-kartlagga-663-satser-i</guid>
-      <pubDate>Mon, 16 Nov 2026 06:02:00 +0200</pubDate>
-      <dc:creator>Rolf Skogling</dc:creator>
-      <category>forskning</category>
-      <description><![CDATA[<p>Finnish logician Jan von Plato of the University of Helsinki has used Anthropic’s AI model Claude to identify 663 theorems that Kurt Gödel proved, sketched or formulated in his unpublished notebooks, The Guardian reported on November 13. The notebooks run to 1,009 pages in Gabelsberger, an obsolete German shorthand that only a handful of people in the world can read.</p>
-<p>Von Plato has been transcribing the material since 2017. In September he gave his transcriptions to Claude, which within days produced an analysis cataloguing the theorems. According to the reporting, around 400 have been confirmed as correct in the Coq proof assistant, around 200 needed repair and roughly 50 were false – some of them already marked as wrong by Gödel himself. One notebook reportedly shows Gödel close to proving the independence of the axiom of choice, the result for which Paul Cohen received the Fields Medal in 1966. Logician Joel David Hamkins of the University of Notre Dame calls the findings remarkable but says the question of what is Gödel’s and what is Claude’s contribution is for historians to settle.</p>
-<p>For the Nordics … this is a Nordic research project that uses AI as a working tool in the history of mathematics and archival research. The project is funded by the European Research Council, which also awards grants to Swedish and Norwegian universities. The same approach – an expert who transcribes and a language model that structures – could become relevant for handwritten collections at the Swedish National Archives and the National Library of Norway, but the example also shows that every result has to be checked: roughly one theorem in thirteen did not hold.</p>
-<p class="news-card__source">Source: <a href="https://www.theguardian.com/science/2026/nov/13/kurt-godel-notebooks-ai-helps-unlock-hidden-discoveries-man-who-transformed-maths">The Guardian</a>, <a href="https://aiweekly.co/alerts/helsinki-team-uses-claude-to-surface-663-gdel-theorems">AI Weekly</a></p>]]></description>
-    </item>
-    <item>
-      <title>Sweden and the UK gather Nordic armed forces on AI for reconnaissance and strike</title>
-      <link>https://ai-skiftet.se/en/nyheter/#dag-2026-11-16</link>
-      <guid isPermaLink="false">ai-skiftet-notis-2026-11-16-sverige-och-storbritannien-samlade-nordiska-forsvarsmakter-kring-ai</guid>
-      <pubDate>Mon, 16 Nov 2026 06:01:00 +0200</pubDate>
-      <dc:creator>Rolf Skogling</dc:creator>
-      <category>reglering</category>
-      <category>norden</category>
-      <description><![CDATA[<p>Sweden and the United Kingdom co-hosted the first Nordic-UK symposium on AI-enabled reconnaissance and strike, held in Lund on November 5–6, the Swedish Armed Forces announced on November 10. Military officers, policy specialists and technical experts from Sweden, Norway, Denmark, Finland and the UK took part.</p>
-<p>The meeting was organized under a Nordic-UK cooperation forum and covered decision support, targeting and information integration, as well as interoperability, command and control and intelligence in coalition operations. According to the Swedish Armed Forces, participants stressed that AI in military settings must be developed and used responsibly, lawfully and ethically. The delegations also visited the South Skåne Regiment, P 7, to observe Swedish experimentation. Colonel Lars Karlsson, chief of operations of the Swedish Army, says the discussions reinforced the importance of continued cooperation between trusted partners.</p>
-<p>For the Nordics … this is a Swedish story first and foremost, and a sign that the AI question in defence is moving from principle towards practice. With Sweden and Finland now in NATO alongside long-standing members Norway and Denmark, the cooperation is about making systems and data work together across borders. AI systems used exclusively for military, defence or national security purposes are excluded from the EU’s AI Act, so responsibility for rules and oversight lies with national governments and parliaments, the Riksdag, the Storting, the Folketing and the Eduskunta – which makes openly reported meetings like this one of the few windows into how the work is being done.</p>
-<p class="news-card__source">Source: <a href="https://www.forsvarsmakten.se/en/contact/press-and-media/nordic-nations-and-uk-meet-in-sweden-to-advan/">Försvarsmakten</a></p>]]></description>
     </item>
   </channel>
 </rss>

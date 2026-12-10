@@ -7,8 +7,45 @@
     <description>Daglig bevakning av AI-utvecklingen med nordisk vinkel: modeller, forskning, fysisk AI, hardvara, kvant, arbetsmarknad, reglering och debatt.</description>
     <language>sv-SE</language>
     <copyright>© 2026 Rolf Skogling</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 05:32:00 +0200</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:28:11 +0200</lastBuildDate>
     <generator>tools/feeds/build_news_rss.py</generator>
+    <item>
+      <title>OpenAI låter ChatGPT avsluta samtal och pausa konton vid tecken på våldsfixering</title>
+      <link>https://ai-skiftet.se/nyheter/#dag-2026-12-10</link>
+      <guid isPermaLink="false">ai-skiftet-notis-2026-12-10-openai-later-chatgpt-avsluta-samtal-och-pausa-konton</guid>
+      <pubDate>Thu, 10 Dec 2026 06:03:00 +0200</pubDate>
+      <dc:creator>Rolf Skogling</dc:creator>
+      <category>debatt</category>
+      <description><![CDATA[<p>OpenAI presenterade onsdagen den 9 december nya ingripanden i ChatGPT för användare som verkar fixerade vid våld. Chattboten visar först en varning, kan sedan avsluta samtalet så att användaren inte längre kommer åt det, och om mönstret återkommer i flera samtal kan kontot pausas i 24 timmar. Vid de allvarligaste överträdelserna kan kontot stängas permanent, och överhängande hot kan lämnas vidare till polis.</p>
+<p>Åtgärderna har tagits fram tillsammans med Moonshot, en organisation som arbetar med säkerhet på nätet och våldsprevention. Att någon diskuterar våld är enligt OpenAI inte i sig ett skäl att avsluta en chatt; ingripandena gäller ett ihållande och oroande intresse. Bolaget uppger att omkring 60 procent av de konton som kvalificerat sig för expertgranskning skulle ha fått en varning, ett avslutat samtal eller en paus redan före granskningen, och att konton med skydden påslagna skickade 43 procent färre meddelanden som tydde på risk för andra. Siffrorna är OpenAIs egna och inte oberoende granskade. Föräldrar med länkade tonårskonton kan få en säkerhetsnotis, men får inte se samtalen. Till bakgrunden hör kritiken efter masskjutningen i Tumbler Ridge i Kanada, där OpenAI enligt uppgifter som Engadget återgett stängde den misstänktes konto utan att underrätta myndigheterna.</p>
+<p>För Norden gäller ändringen direkt. Enligt OpenAIs hjälpsida rullas ingripandena ut stegvis för personliga ChatGPT-konton i hela världen, men inte för företags- och utbildningskonton. Svenska och norska lärosäten som använder ChatGPT Edu berörs alltså inte, medan studenter och elever med privata konton gör det. OpenAI redovisar inte hur träffsäker bedömningen är på svenska, norska eller andra mindre språk. Automatiska bedömningar av samtalsinnehåll som leder till avstängning kan omfattas av dataskyddsförordningens regler om automatiserade beslut, där IMY och Datatilsynet är tillsynsmyndigheter. Den som stängs av tillfälligt kan överklaga enligt instruktionerna i avstängningsmejlet.</p>
+<p class="news-card__source">Källa: <a href="https://openai.com/index/violence-interventions-in-chatgpt/">OpenAI</a>, <a href="https://help.openai.com/en/articles/20001424">OpenAI Help Center</a>, <a href="https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html">CNBC</a>, <a href="https://www.engadget.com/2218076/openai-notify-parents-teen-banned-chatgpt-violence/">Engadget</a></p>]]></description>
+    </item>
+    <item>
+      <title>EQT-stödda EdgeConneX bygger datacenter för tre miljarder euro i finländska Vasa</title>
+      <link>https://ai-skiftet.se/nyheter/#dag-2026-12-10</link>
+      <guid isPermaLink="false">ai-skiftet-notis-2026-12-10-eqt-stodda-edgeconnex-bygger-datacenter-for-tre-miljarder</guid>
+      <pubDate>Thu, 10 Dec 2026 06:02:00 +0200</pubDate>
+      <dc:creator>Rolf Skogling</dc:creator>
+      <category>infrastruktur</category>
+      <category>norden</category>
+      <description><![CDATA[<p>Datacenterbolaget EdgeConneX meddelade onsdagen den 9 december att det investerar omkring tre miljarder euro i ett datacentercampus i Vasa på Finlands västkust. Det är bolagets första etablering i Finland. Bygget påbörjades under andra kvartalet 2026, och kapaciteten ska tas i drift etappvis under 2028 och 2029.</p>
+<p>Anläggningen ligger i industriområdet GigaVaasa och ska enligt bolaget betjäna AI, molntjänster och högpresterande beräkningar. I full drift väntas den ge omkring 250 direkta och omkring 400 indirekta arbetstillfällen. EdgeConneX har inte angett någon total effekt. Enligt Infrastrukturnyheter, som hänvisar till ett regionalt myndighetsunderlag, omfattar första etappen 200 megawatt i två byggnader. Ingen kund är namngiven, och återvinning av spillvärme, eventuellt till fjärrvärme, utreds men är inte avtalad. Vasas stadsdirektör Tomas Häyry säger att datacenter passar det lokala energiklustret.</p>
+<p>För Norden är det ännu ett stort kapitalflöde till nordisk el och mark. EdgeConneX stöds av svenska EQT och har tidigare aviserat etableringar i både Sverige och Norge. Nyheten kommer veckan efter att Svenska kraftnät pausat besked om nya stora elanslutningar till halvårsskiftet 2027 och fem partier i Stortinget enats om att utreda en tillståndsordning för datacenter. För svenska och norska kommuner som konkurrerar om samma slags etableringar blir elnät och tillstånd avgörande.</p>
+<p class="news-card__source">Källa: <a href="https://www.infrastrukturnyheter.se/20261209/34000/eqt-stodda-edgeconnex-satsar-tre-miljarder-euro-i-vasa">Infrastrukturnyheter</a>, <a href="https://www.byteseu.com/2576998/">Bytes Europe</a></p>]]></description>
+    </item>
+    <item>
+      <title>Anthropic-studie: forskare med Claude Code startade fler projekt men fick inte ut fler artiklar</title>
+      <link>https://ai-skiftet.se/nyheter/#dag-2026-12-10</link>
+      <guid isPermaLink="false">ai-skiftet-notis-2026-12-10-anthropic-studie-forskare-med-claude-code-startade-fler</guid>
+      <pubDate>Thu, 10 Dec 2026 06:01:00 +0200</pubDate>
+      <dc:creator>Rolf Skogling</dc:creator>
+      <category>forskning</category>
+      <description><![CDATA[<p>Samhällsvetare som fick gratis tillgång till kodagenten Claude Code startade 14 procent fler empiriska forskningsprojekt än en kontrollgrupp, men fick inte ut signifikant fler artiklar. Det visar ett randomiserat försök som Anthropic publicerade måndagen den 7 december. Av 960 kvantitativa samhällsvetare i USA och Kanada lottades 400 till två månaders gratis tillgång, medan 560 utgjorde kontrollgrupp.</p>
+<p>Försöket pågick från mars till oktober 2026, och utfall och modeller var förregistrerade. Efter sex månader låg antalet inskickade artiklar och publicerade arbetspapper fyra procent högre i försöksgruppen, en skillnad som inte är statistiskt säkerställd. Inte heller kvaliteten skilde sig, mätt med en automatisk bedömning gjord av Anthropics egen modell Claude Opus 5.5 – en metod som författarna själva skriver inte fångar alla dimensioner av kvalitet. Försöksgruppen använde AI oftare än kontrollgruppen till datastädning, analys och kodning samt robusthetskontroller, och deltagarna pekade ut datatillgång och skrivande, inte kod, som de centrala hindren. Studien började som ett forskningsprojekt vid MIT, och Anthropic stod för konton och tokens; bolaget utvärderar alltså sin egen produkt.</p>
+<p>För Norden är resultatet ett sällsynt randomiserat underlag i debatten om AI i forskningen. För Vetenskapsrådet, norska Forskningsrådet och lärosäten som KTH, Chalmers, UiO och NTNU, som överväger hur AI-verktyg ska användas i forskningen, tyder studien på att licenser i sig inte ger fler publikationer på ett halvår. Deltagarna var nordamerikanska, och hur väl resultaten går att överföra till nordiska forskningsmiljöer är inte undersökt. Khrono har nyligen rapporterat att norska Forskningsrådets eget underlag om AI i forskningen skrevs med omfattande AI-hjälp.</p>
+<p class="news-card__source">Källa: <a href="https://www.anthropic.com/research/social-science-rct">Anthropic</a>, <a href="https://thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers">The Next Web</a></p>]]></description>
+    </item>
     <item>
       <title>Google släpper bildmodellen Nano Banana 3 – redigerar enskilda objekt och delar upp bilder i lager</title>
       <link>https://ai-skiftet.se/nyheter/#dag-2026-12-09</link>
@@ -990,55 +1027,6 @@
 <p>Enligt Alibabas egna mätningar använder Qwen4-Max upp till 35 procent färre tokens än föregångaren Qwen3.8-Max och sänker den genomsnittliga kostnaden per uppgift med omkring 60 procent i bolagets eget test Work360; siffrorna är inte oberoende granskade. Priset anges till 1,50 dollar per miljon inmatade och 4,50 dollar per miljon utmatade tokens, med skillnader mellan regioner. Modellens vikter släpps inte, men Alibaba säger att mindre Qwen4-modeller med öppna vikter ska följa.</p>
 <p>För Norden … är skillnaden mellan flaggskeppet och de utlovade småmodellerna det viktiga. Alibaba har släppt många tidigare Qwen-modeller med öppna vikter som kan köras på egna servrar, men Max-modellerna – nu Qwen4-Max – har bara nåtts via Alibabas moln. För svenska och norska myndigheter och företag blir användningen därmed en fråga om att lämna data till en kinesisk molnleverantör, något som ska prövas mot dataskyddsförordningen med IMY och Datatilsynet som tillsynsmyndigheter. De mindre modellerna med öppna vikter är de som kan bli aktuella för egen drift, till exempel hos AI Sweden eller vid norska universitet.</p>
 <p class="news-card__source">Källa: <a href="https://siliconangle.com/2026/11/16/alibaba-launches-qwen4-max-with-training-attention-optimizations/">SiliconANGLE</a>, <a href="https://casrai.org/news/alibaba-qwen4-max-general-release-million-token-context-2026">CASRAI</a></p>]]></description>
-    </item>
-    <item>
-      <title>Alla flyg i USA stoppades på marken dagar efter att AI-verktyget SMART infördes nationellt</title>
-      <link>https://ai-skiftet.se/nyheter/#dag-2026-11-16</link>
-      <guid isPermaLink="false">ai-skiftet-notis-2026-11-16-alla-flyg-i-usa-stoppades-pa-marken-dagar</guid>
-      <pubDate>Mon, 16 Nov 2026 06:04:00 +0200</pubDate>
-      <dc:creator>Rolf Skogling</dc:creator>
-      <category>infrastruktur</category>
-      <description><![CDATA[<p>USA:s luftfartsmyndighet FAA stoppade alla avgångar i hela landet under flera timmar fredagen den 13 november, tre dagar efter att myndigheten meddelat att AI-verktyget SMART skulle användas i samtliga 22 regionala flygledningscentraler. Enligt KRON4 är det bara tredje gången FAA utfärdar ett landsomfattande flygstopp; de tidigare kom efter terrorattackerna den 11 september 2001, då hela luftrummet stängdes, och när NOTAM-systemet havererade i januari 2023, då inga avgångar tilläts.</p>
-<p>FAA har förklarat stoppet med kommunikationsproblem vid flygledningscentralerna. Transportminister Sean Duffy säger att SMART inte spelade någon roll i stoppet, och leverantören Air Space Intelligence förnekar också ett samband. SMART väger samman omkring 200 dataströmmar och föreslår omledningar som lokala chefer vid flygledningen avgör om de ska följa. Orsaken är ännu inte officiellt fastställd.</p>
-<p>För Norden … är lärdomen att ett AI-stöd inte kan bedömas skilt från nätet det körs i. LFV i Sverige och Avinor i Norge har båda flyttat flygledningen för flera flygplatser till fjärrstyrda torn – LFV styr flygplatser från Sundsvall och Avinor från Bodø – vilket gör tele- och dataförbindelserna lika säkerhetskritiska som systemen ovanpå dem. Oavsett om SMART frias eller inte visar händelsen att nya, dataintensiva verktyg måste provas mot den äldre infrastruktur de kopplas in i, en fråga för Transportstyrelsen och norska Luftfartstilsynet, som har tillsyn över flygtrafiktjänsten.</p>
-<p class="news-card__source">Källa: <a href="https://thehill.com/policy/transportation/6220416-faa-smart-ai-ground-stop-denial/">The Hill</a>, <a href="https://www.washingtontimes.com/news/2026/nov/13/faa-expanded-ai-air-traffic-tool-centers-days-nationwide-ground-stop/">The Washington Times</a>, <a href="https://www.yahoo.com/news/us/articles/nationwide-ground-stop-happened-just-225837585.html">KRON4/Yahoo News</a>, <a href="https://aerotime.aero/articles/faa-smart-air-traffic-tool-22-en-route-centers">AeroTime</a></p>]]></description>
-    </item>
-    <item>
-      <title>OpenAI lägger ned sitt fristående robotteam – allmänna modeller ska styra robotarna</title>
-      <link>https://ai-skiftet.se/nyheter/#dag-2026-11-16</link>
-      <guid isPermaLink="false">ai-skiftet-notis-2026-11-16-openai-lagger-ned-sitt-fristaende-robotteam-allmanna-modeller</guid>
-      <pubDate>Mon, 16 Nov 2026 06:03:00 +0200</pubDate>
-      <dc:creator>Rolf Skogling</dc:creator>
-      <category>fysisk-ai</category>
-      <description><![CDATA[<p>OpenAI har upplöst sitt fristående robotteam och fördelat forskarna på andra delar av bolaget, bekräftade företaget för Fortune den 13 november. Forskarna flyttas till huvudforskningen under forskningschefen Mark Chen, medan de tillämpade robot- och hårdvaruteamen går till Greg Brockmans Applied-organisation.</p>
-<p>OpenAI har tidigare lagt ned en robotgrupp. Den lades ned 2020 med hänvisning till brist på robotdata, och ett nytt team byggdes upp 2024. Motiveringen nu är att bolaget anser att allmänna modeller som GPT-6 Astra kan styra robotar direkt: i en Nvidia-studie nådde en Astra-driven agent 74,8 procent lyckade försök på simulerade manipulationsuppgifter, mot 51 procent för de bästa specialiserade modellerna. OpenAI säger att robotik fortfarande är centralt och att Sam Altman siktar på en första offentlig demonstration av en egen humanoid 2027. Russ Tedrake, professor vid MIT och vd för robotbolaget Walden Robotics, invänder att robotbolag har ett försprång i erfarenhet från verklig drift.</p>
-<p>För Norden … berör beslutet främst 1X Technologies, humanoidbolaget med rötter i Norge som 2023 fick finansiering från OpenAI:s startupfond. Om allmänna modeller blir robotarnas hjärnor flyttas konkurrensen från egna robotmodeller till hårdvara, säkerhet och data från verklig drift – ett område där danskgrundade bolag som Universal Robots och MiR, i dag ägda av amerikanska Teradyne, har en stor installerad bas. För forskningsmiljöer vid NTNU och Sintef och för WASP-finansierade robotgrupper i Sverige blir frågan om vad som ska byggas själv och vad som ska tas in som grundmodell mer angelägen.</p>
-<p class="news-card__source">Källa: <a href="https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots/">Fortune</a>, <a href="https://the-decoder.com/openai-reassigns-robotics-researchers-to-other-teams-as-general-purpose-models-might-make-specialized-robotics-ai-unnecessary/">The Decoder</a></p>]]></description>
-    </item>
-    <item>
-      <title>Claude hjälpte Helsingforsforskare att kartlägga 663 satser i Kurt Gödels stenografiska anteckningar</title>
-      <link>https://ai-skiftet.se/nyheter/#dag-2026-11-16</link>
-      <guid isPermaLink="false">ai-skiftet-notis-2026-11-16-claude-hjalpte-helsingforsforskare-att-kartlagga-663-satser-i</guid>
-      <pubDate>Mon, 16 Nov 2026 06:02:00 +0200</pubDate>
-      <dc:creator>Rolf Skogling</dc:creator>
-      <category>forskning</category>
-      <description><![CDATA[<p>Den finländske logikern Jan von Plato vid Helsingfors universitet har med hjälp av Anthropics AI-modell Claude hittat 663 satser som Kurt Gödel bevisade, skisserade eller formulerade i sina opublicerade anteckningsböcker, rapporterade The Guardian den 13 november. Anteckningarna omfattar 1 009 sidor på Gabelsberger, en utdöd tysk stenografi som bara en handfull personer i världen kan läsa.</p>
-<p>Von Plato har transkriberat materialet sedan 2017. I september gav han sina transkriptioner till Claude, som på några dagar levererade en analys som katalogiserade satserna. Enligt rapporteringen har omkring 400 av dem bekräftats som korrekta i bevisassistenten Coq, omkring 200 behövde justeras och ett femtiotal var felaktiga – en del av dem hade Gödel själv markerat som felaktiga. En av anteckningsböckerna ska visa att Gödel var nära att bevisa att urvalsaxiomet är oberoende, det resultat som gav Paul Cohen Fieldsmedaljen 1966. Logikern Joel David Hamkins vid University of Notre Dame kallar fynden anmärkningsvärda men säger att frågan om vad som är Gödels och vad som är Claudes bidrag får avgöras av historiker.</p>
-<p>För Norden … är detta ett nordiskt forskningsprojekt som använder AI som arbetsverktyg i matematikhistoria och arkivforskning. Projektet finansieras av Europeiska forskningsrådet, ERC, som också delar ut anslag till svenska och norska lärosäten. Samma arbetssätt – en expert som transkriberar och en språkmodell som strukturerar – kan bli aktuellt för handskrivna samlingar hos Riksarkivet och norska Nasjonalbiblioteket, men exemplet visar också att varje resultat måste kontrolleras: ungefär var trettonde sats höll inte.</p>
-<p class="news-card__source">Källa: <a href="https://www.theguardian.com/science/2026/nov/13/kurt-godel-notebooks-ai-helps-unlock-hidden-discoveries-man-who-transformed-maths">The Guardian</a>, <a href="https://aiweekly.co/alerts/helsinki-team-uses-claude-to-surface-663-gdel-theorems">AI Weekly</a></p>]]></description>
-    </item>
-    <item>
-      <title>Sverige och Storbritannien samlade nordiska försvarsmakter kring AI för spaning och bekämpning</title>
-      <link>https://ai-skiftet.se/nyheter/#dag-2026-11-16</link>
-      <guid isPermaLink="false">ai-skiftet-notis-2026-11-16-sverige-och-storbritannien-samlade-nordiska-forsvarsmakter-kring-ai</guid>
-      <pubDate>Mon, 16 Nov 2026 06:01:00 +0200</pubDate>
-      <dc:creator>Rolf Skogling</dc:creator>
-      <category>reglering</category>
-      <category>norden</category>
-      <description><![CDATA[<p>Sverige och Storbritannien stod värdar för det första nordisk-brittiska symposiet om AI-stödd spaning och bekämpning, som hölls i Lund den 5–6 november, meddelade Försvarsmakten den 10 november. Militärer, policyexperter och tekniska specialister från Sverige, Norge, Danmark, Finland och Storbritannien deltog.</p>
-<p>Mötet arrangerades inom ett nordisk-brittiskt samarbetsforum och handlade om beslutsstöd, målval och informationsintegration, men också om interoperabilitet, ledning och underrättelser i koalitionsoperationer. Enligt Försvarsmakten betonade deltagarna att AI i militära sammanhang ska utvecklas och användas ansvarsfullt, lagligt och etiskt. Delegationerna besökte även Södra skånska regementet, P 7, för att se svenska försök. Överste Lars Karlsson, operationschef vid armén, säger att diskussionerna förstärkte vikten av fortsatt samarbete mellan betrodda partner.</p>
-<p>För Norden … är detta en svensk primärnyhet som är ett tecken på att AI-frågan i försvaret rör sig från princip mot praktik. Med Sverige och Finland i Nato tillsammans med de gamla medlemmarna Norge och Danmark handlar samarbetet om att system och data ska fungera tillsammans över gränserna. AI-system som uteslutande används för militära ändamål, försvar eller nationell säkerhet är undantagna från EU:s AI-förordning, så ansvaret för regler och kontroll ligger hos de nationella regeringarna och parlamenten, riksdagen, Stortinget, Folketinget och Eduskunta – vilket gör öppet redovisade möten som detta till en av få möjligheter till insyn i hur arbetet bedrivs.</p>
-<p class="news-card__source">Källa: <a href="https://www.forsvarsmakten.se/en/contact/press-and-media/nordic-nations-and-uk-meet-in-sweden-to-advan/">Försvarsmakten</a></p>]]></description>
     </item>
   </channel>
 </rss>
