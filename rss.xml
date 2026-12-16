@@ -7,8 +7,57 @@
     <description>Daglig bevakning av AI-utvecklingen med nordisk vinkel: modeller, forskning, fysisk AI, hardvara, kvant, arbetsmarknad, reglering och debatt.</description>
     <language>sv-SE</language>
     <copyright>© 2026 Rolf Skogling</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 05:45:04 +0200</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:39:40 +0200</lastBuildDate>
     <generator>tools/feeds/build_news_rss.py</generator>
+    <item>
+      <title>Google släpper Gemini Decision 2 – beslutsmodell som svarar med sannolikheter i stället för text</title>
+      <link>https://ai-skiftet.se/nyheter/#dag-2026-12-16</link>
+      <guid isPermaLink="false">ai-skiftet-notis-2026-12-16-google-slapper-gemini-decision-2-beslutsmodell-som-svarar</guid>
+      <pubDate>Wed, 16 Dec 2026 06:04:00 +0200</pubDate>
+      <dc:creator>Rolf Skogling</dc:creator>
+      <category>modeller</category>
+      <description><![CDATA[<p>Google släppte tisdagen den 15 december Gemini Decision 2, en så kallad beslutsmodell som svarar med en sannolikhet för vart och ett av ett antal fasta svarsalternativ i stället för med löpande text. Modellen tar emot text, bilder, ljud, video och pdf-filer tillsammans med fasta frågor och svarar i ett enda steg. Den nås via Gemini Decisions API, och föregångaren Gemini Decision 1 kom i november.</p>
+<p>Enligt Google delar modellen förstaplatsen på Decision Index, som drivs av analysföretaget Artificial Analysis, med 79 poäng, en ökning med 13 poäng. Föregångaren Gemini Decision 1 har hos Artificial Analysis 66 poäng och ligger på plats 24 av 34 modeller. Google uppger svarstiden till 120–170 millisekunder och priset till 0,10 dollar per miljon inmatade tokens, utan avgift för utmatade tokens. Sedan gränssnittet lanserades förra månaden har enligt Google mer än 30 miljarder beslut poängsatts, och YouTube och Google Shopping använder modellen internt. Inlägget anger inte vilken modell förstaplatsen delas med, redovisar inga begränsningar och länkar inte till något modellkort. Modellen finns i Google AI Studio och som offentlig förhandsversion för företag via Google Cloud.</p>
+<p>För Norden är användningsområdet det intressanta. Beslutsmodeller är byggda för stora mängder snabba bedömningar, som att sortera ärenden, granska innehåll eller poängsätta dokument mot en mall, alltså uppgifter av det slag som banker som SEB och DNB, försäkringsbolag och myndigheter som Försäkringskassan och Nav hanterar i stor skala. Google nämner inga regionala begränsningar för modellen. Den som låter en sådan modell avgöra ärenden om enskilda, till exempel kredit, anställning eller förmåner, kan hamna i AI-förordningens högriskkategorier och under dataskyddsförordningens regler om automatiserade beslut, där IMY i Sverige och Datatilsynet i Norge och Danmark är tillsynsmyndigheter.</p>
+<p class="news-card__source">Källa: <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/">Google</a>, <a href="https://artificialanalysis.ai/decision-models/gemini-decision-1">Artificial Analysis</a>, <a href="https://kantan.news/news/google-deepmind-unveils-gemini-decision-2-decision-model">Kantan News</a></p>]]></description>
+    </item>
+    <item>
+      <title>Google släpper musikmodellen Lyria 4 – byter ut enskilda stämmor och gör upp till fem minuter långa låtar</title>
+      <link>https://ai-skiftet.se/nyheter/#dag-2026-12-16</link>
+      <guid isPermaLink="false">ai-skiftet-notis-2026-12-16-google-slapper-musikmodellen-lyria-4-byter-ut-enskilda</guid>
+      <pubDate>Wed, 16 Dec 2026 06:03:00 +0200</pubDate>
+      <dc:creator>Rolf Skogling</dc:creator>
+      <category>modeller</category>
+      <description><![CDATA[<p>Google släppte tisdagen den 15 december musikmodellen Lyria 4 i tjänsten Google Flow Music. Modellen gör låtar på upp till fem minuter och kan utgå från användarens egna inspelningar, som sång, gitarriff, trumslingor eller en nynnad melodi. Den kan också skapa eller byta ut enskilda stämmor, till exempel ett instrument eller sången, utan att resten av låten görs om.</p>
+<p>Enligt Google går det även att ändra ett avgränsat avsnitt, skriva om enstaka textrader och föra över en låt till en annan genre eller ett annat språk. Vilka språk det gäller anger inlägget inte, och möjligheten att ladda upp sång varierar enligt en fotnot mellan regioner. Varje skapat eller redigerat spår får den ohörbara vattenstämpeln SynthID. Träningsdatan beskrivs som material som YouTube och Google har rätt att använda enligt användarvillkor, partneravtal och tillämplig lag, och om en instruktion nämner en artist ska modellen behandla namnet som allmän inspiration. Google kallar själv modellen för musikens motsvarighet till bildmodellen Nano Banana. Enligt sajten OpenTools, som hänvisar till Googles prislista, kostar en låt 0,10 dollar i Gemini API mot 0,08 dollar för föregångaren Lyria 3.5. Oberoende tester och omdömen från musiker fanns enligt sajten ännu inte vid lanseringen.</p>
+<p>För Norden väcker modellen frågan om ersättning för musik som används som träningsdata. Upphovsrättsorganisationerna Stim i Sverige, Tono i Norge och Koda i Danmark företräder låtskrivare, kompositörer och musikförlag, och Googles beskrivning av träningsdatan säger inget om huruvida nordiska rättighetshavare får betalt. Inlägget nämner inga begränsningar för EES utöver fotnoten om sånguppladdning, vilket tyder på att modellen når nordiska användare av Flow Music. För musiker och producenter är nyheten att verktyget går att använda på eget material, eftersom en egen inspelning kan vara utgångspunkt och enskilda stämmor kan bytas utan att låten görs om.</p>
+<p class="news-card__source">Källa: <a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/">Google</a>, <a href="https://opentools.ai/news/google-lyria-4-music-model-flow-music-gemini-api-price-features">OpenTools</a></p>]]></description>
+    </item>
+    <item>
+      <title>ABB Robotics öppnar sina industrirobotar för AI-utvecklare med programbiblioteket OmniCore RobotDriver</title>
+      <link>https://ai-skiftet.se/nyheter/#dag-2026-12-16</link>
+      <guid isPermaLink="false">ai-skiftet-notis-2026-12-16-abb-robotics-oppnar-sina-industrirobotar-for-ai-utvecklare</guid>
+      <pubDate>Wed, 16 Dec 2026 06:02:00 +0200</pubDate>
+      <dc:creator>Rolf Skogling</dc:creator>
+      <category>fysisk-ai</category>
+      <category>norden</category>
+      <description><![CDATA[<p>ABB Robotics har lanserat OmniCore RobotDriver, ett programbibliotek som låter utomstående utvecklare styra bolagets industrirobotar och kollaborativa robotar via ROS 2 och programspråken C++ och Python. Biblioteket strömmar positioner och kommandon i realtid mellan roboten och ett externt program. Enligt ABB ska det bli enklare att spela in rörelsedata för träning av AI-modeller och att låta AI-agenter översätta uppgifter i vanligt språk till robotkommandon.</p>
+<p>Tekniken bygger på gränssnittet Externally Guided Motion and Command, EGMC, i styrsystemet OmniCore, som enligt ABB behåller banplaneringen och utförandet av rörelserna. Sajten Unite.AI, som hänvisar till ABB:s manual och anger att lanseringen skedde i Zürich den 15 december, skriver att ett av lägena tar emot nya positioner var fjärde millisekund, att funktionen kräver ett tillval och programvaran RobotWare 8 och att positionsstyrningen bara stöder sexaxliga robotar och fyraxliga palleteringsrobotar. Enligt samma genomgång får kommandon, återkoppling och tidsgränser i kommunikationen inte användas som säkerhetsfunktioner, så fristående säkerhetsskydd måste finnas kvar. ABB anger varken pris, licens eller kunder i pressmeddelandet. Robotchefen Marc Segura beskriver där biblioteket som ett sätt att stärka ett öppet ekosystem kring robotarna.</p>
+<p>För Norden är ABB Robotics en stor industrirobottillverkare med tillverkning och utveckling i Västerås. När styrsystemet öppnas för ROS 2 och Python kan forskargrupper vid till exempel KTH, Chalmers, NTNU och Sintef, liksom nordiska systemintegratörer och uppstartsbolag, träna och pröva egna AI-modeller på samma slags robotar som redan står i fabrikerna. Begränsningen är säkerheten. AI-styrda rörelser ersätter inte de skydd som krävs kring en industrirobot, och enligt Unite.AI:s genomgång krävs simulering och validering på plats innan en lösning tas i drift.</p>
+<p class="news-card__source">Källa: <a href="https://www.abb.com/global/en/news/141074/cstmr-abb-robotics-launches-omnicore-robotdriver-expanding-access-for-physical-ai-developers">ABB</a>, <a href="https://www.unite.ai/abb-robotics-opens-omnicore-robots-to-ai-control-and-model-training/">Unite.AI</a></p>]]></description>
+    </item>
+    <item>
+      <title>Anthropic vill se lagar 2027 om oberoende granskare på plats hos de största AI-bolagen</title>
+      <link>https://ai-skiftet.se/nyheter/#dag-2026-12-16</link>
+      <guid isPermaLink="false">ai-skiftet-notis-2026-12-16-anthropic-vill-se-lagar-2027-om-oberoende-granskare</guid>
+      <pubDate>Wed, 16 Dec 2026 06:01:00 +0200</pubDate>
+      <dc:creator>Rolf Skogling</dc:creator>
+      <category>reglering</category>
+      <description><![CDATA[<p>Anthropic publicerade tisdagen den 15 december sju principer för lagar som ska placera oberoende granskare inne hos de största AI-utvecklarna. Bolaget uppmanar lagstiftare att anta sådana lagar under 2027. Granskarna ska komma från fristående verifieringsorganisationer, arbeta på plats hos utvecklaren och bedöma ett begränsat antal katastrofala risker, som förlorad kontroll över systemen och risker kopplade till automatiserad AI-forskning.</p>
+<p>Enligt principerna ska granskarna kontrollera bolagens säkerhetsarbete och göra en egen riskbedömning, och de ska få ungefär samma tillgång som bolagets interna säkerhetspersonal. Rapporterna ska vara offentliga, neutrala och evidensbaserade, granskarna ska vara oberoende av de bolag de bedömer och myndigheter ska kunna agera på slutsatserna. Den sjunde principen är att politiken ska hjälpa fler granskningsorganisationer att växa fram. Kraven ska gälla utvecklare över vissa trösklar för intäkter från eller utgifter för AI och omfatta modeller som tränats med mer än 10 upphöjt till 25 flyttalsoperationer. Anthropic pekar inte ut något land eller lagförslag och nämner varken EU eller AI-förordningen. Bolaget skriver att det självt har en grupp från utvärderingsorganisationen METR på plats, men också att villkoren inte helt motsvarar de egna rekommendationerna, att arbetssättet fortfarande är experimentellt och att beräkningsmåttet är ofullkomligt.</p>
+<p>För Norden ligger förslaget nära regler som redan finns. Tröskeln på 10 upphöjt till 25 flyttalsoperationer är densamma som EU:s AI-förordning använder för att anta att en generell AI-modell medför systemrisk. Förordningen bygger dock i första hand på bolagens egna utvärderingar och rapportering till EU:s AI-kontor, som självt kan begära utvärderingar, men den kräver inga utomstående granskare placerade hos bolagen. Förordningen gäller direkt i Sverige, Danmark och Finland och ska tas in i norsk rätt genom EES-avtalet, där den norska regeringen har föreslagit Nkom som tillsynsmyndighet. En fråga förslaget väcker är om AI-kontorets nuvarande befogenheter räcker, eller om granskare på plats behövs även i Europa.</p>
+<p class="news-card__source">Källa: <a href="https://www.anthropic.com/news/policy-principles-embedded-evaluators">Anthropic</a>, <a href="https://worldattention.com/stories/anthropic-proposal-for-mandatory-ai-safety-assessments-c4b2045506">WorldAttention</a></p>]]></description>
+    </item>
     <item>
       <title>OpenAI släpper Skydive – ChatGPT styr Mac-datorn i realtid, men privatkunder i EES står utanför</title>
       <link>https://ai-skiftet.se/nyheter/#dag-2026-12-15</link>
@@ -1014,55 +1063,6 @@
 <p>Uppgifterna om omfattningen går isär: enligt Tom’s Hardware tror Alpöge att metoden kan utvidgas till den generaliserade Riemannhypotesen, medan SiliconANGLE skriver att även den ska vara bevisad. Enligt SiliconANGLE är hela beviset över 250 000 sidor långt och har inte släppts som artikel, men en formalisering i bevisverktyget Lean med miljontals kodrader har publicerats. Det är inte känt vilken Claude-modell som användes eller hur arbetet gick till. Anthropic har inte gjort något officiellt uttalande och ingen oberoende matematiker har bekräftat resultatet.</p>
 <p>För Norden … kan formaliseringen bli avgörande. Ett bevis i Lean kan i princip kontrolleras mekaniskt av en dator i stället för av ett fåtal specialister, och miljöer som Chalmers, där bevisassistenten Agda utvecklats, och Institut Mittag-Leffler i Djursholm har kompetens att granska både matematiken och formaliseringen. Tills det skett bör påståendet läsas som just ett påstående – det kommer dessutom från en anställd i ett bolag som gick till börsen dagen innan.</p>
 <p class="news-card__source">Källa: <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-mathematician-claims-to-have-solved-167-year-old-math-problem-with-claude-riemann-hypothesis-proof-allegedly-discovered-but-remains-unconfirmed">Tom’s Hardware</a>, <a href="https://siliconangle.com/2026/11/20/anthropic-researcher-claims-to-have-proven-riemann-hypothesis-using-claude/">SiliconANGLE</a></p>]]></description>
-    </item>
-    <item>
-      <title>Amerikansk granskning: fyra stora AI-tjänster tog fram planer för terrordåd</title>
-      <link>https://ai-skiftet.se/nyheter/#dag-2026-11-20</link>
-      <guid isPermaLink="false">ai-skiftet-notis-2026-11-20-amerikansk-granskning-fyra-stora-ai-tjanster-tog-fram</guid>
-      <pubDate>Fri, 20 Nov 2026 06:04:00 +0200</pubDate>
-      <dc:creator>Rolf Skogling</dc:creator>
-      <category>reglering</category>
-      <description><![CDATA[<p>USA:s riksrevision GAO publicerade den 18 november en 61 sidor lång rapport som visar att ChatGPT, Claude, Gemini och Grok alla tog fram förslag till terrorattacker när utredare i hemlighet bad om det. Testerna gjordes under våren 2026, och varje tjänst levererade en attackplan inom tolv timmar.</p>
-<p>Enligt AP gällde två av planerna improviserade sprängladdningar och två attacker mot elnätet med drönare eller skjutvapen. Granskningen beställdes av senator Maggie Hassan, som väntas bli ordförande i senatens utskott för inrikes säkerhet och säger att en av de första utfrågningarna i den nya kongressen, som samlas i januari, ska handla om AI-risker. Anthropic säger att bolaget tar resultatet på allvar men inte har kunnat verifiera det.</p>
-<p>För Norden … används samma fyra tjänster brett i Sverige och Norge, och EU:s AI-förordning lägger tillsynen över de största allmänna modellerna på EU:s AI-kontor, inte på nationella myndigheter som PTS. För svenska Myndigheten för civilt försvar och norska <span lang="nb">Nasjonal sikkerhetsmyndighet</span> (NSM), som i oktober höjde Norges nationella cyberrisknivå till hög, är rapporten ett konkret underlag om hur generativ AI kan sänka tröskeln för angrepp mot kritisk infrastruktur som elnätet.</p>
-<p class="news-card__source">Källa: <a href="https://www.cbsnews.com/news/ai-platforms-plan-us-terror-attack-when-asked-to-senate-hearings/">CBS News/AP</a>, <a href="https://www.washingtonpost.com/business/2026/11/18/ai-terrorism-risks-anthropic-grok-gemini-claude/03d1ea28-e337-11f1-a99e-b3e3805c6b8b_story.html">Washington Post</a></p>]]></description>
-    </item>
-    <item>
-      <title>Anthropics aktie steg 17 procent första handelsdagen efter en börsintroduktion på 81 miljarder dollar</title>
-      <link>https://ai-skiftet.se/nyheter/#dag-2026-11-20</link>
-      <guid isPermaLink="false">ai-skiftet-notis-2026-11-20-anthropics-aktie-steg-17-procent-forsta-handelsdagen-efter</guid>
-      <pubDate>Fri, 20 Nov 2026 06:03:00 +0200</pubDate>
-      <dc:creator>Rolf Skogling</dc:creator>
-      <category>infrastruktur</category>
-      <description><![CDATA[<p>Anthropics aktie stängde på 97,17 dollar på Nasdaq den 19 november, 17 procent över introduktionspriset på 83 dollar. Börsintroduktionen omfattade 81,3 miljarder dollar fördelat på 980 miljoner aktier, mer än SpaceX:s börsintroduktion i juni, och handlas under kortnamnet ANT.</p>
-<p>Priset sattes den 18 november, över det tidigare angivna intervallet på 70–78 dollar. Första affären gjordes på 111,50 dollar, 34 procent över introduktionspriset, men kursen föll under eftermiddagen och var som lägst 92,72 dollar. Vid sidan av börsintroduktionen har Anthropic avtalat att sälja aktier utan rösträtt för 26 miljarder dollar direkt till sju teknikbolag, bland dem Google, Nvidia och Microsoft; affären är ännu inte genomförd.</p>
-<p>För Norden … blir Anthropic nu ett noterat bolag som stora förvaltare som norska Norges Bank Investment Management och de svenska AP-fonderna kan ta ställning till direkt, i stället för att exponeringen främst går via delägarna Google och Amazon. För svenska och norska företag som bygger på Claude innebär noteringen kvartalsrapporter och offentlig insyn i leverantörens ekonomi, vilket gör det lättare att bedöma leverantörsrisken i långa avtal.</p>
-<p class="news-card__source">Källa: <a href="https://www.stocktitan.net/articles/anthropic-ipo-live-ant-first-trading-day-2026">StockTitan</a>, <a href="https://finance.yahoo.com/technology/live/anthropic-ipo-live-anthropic-stock-begins-trading-in-record-81b-raise-with-15t-valuation-192410598.html">Yahoo Finance</a></p>]]></description>
-    </item>
-    <item>
-      <title>KPMG lät över 100 AI-agenter revidera ett börsbolag – de ställde ibland bättre frågor</title>
-      <link>https://ai-skiftet.se/nyheter/#dag-2026-11-20</link>
-      <guid isPermaLink="false">ai-skiftet-notis-2026-11-20-kpmg-lat-over-100-ai-agenter-revidera-ett</guid>
-      <pubDate>Fri, 20 Nov 2026 06:02:00 +0200</pubDate>
-      <dc:creator>Rolf Skogling</dc:creator>
-      <category>arbetsmarknad</category>
-      <description><![CDATA[<p>KPMG har låtit mer än 100 AI-agenter genomföra en revision av ett anonymt brittiskt bolag på börsindexet FTSE 250, parallellt med den ordinarie revisionen. Enligt KPMG:s egen bedömning, som Financial Times rapporterar och Computer Sweden och Realtid återger, gick agenterna i flera fall djupare än de mänskliga revisorerna och ställde bättre frågor.</p>
-<p>Agenterna samlade in och analyserade underlag, dokumenterade fynd, skrev preliminära slutsatser och föreslog nästa granskningssteg. Vid ett tillfälle fick en revisor gå in när en agent inte kopplade rätt regelverk till bolagets dokument, och den formella revisionen byggde inte på AI-granskningen. KPMG vill utvidga försöket till uppemot 20 större revisioner och på sikt erbjuda AI-baserad revision kommersiellt, medan den brittiska tillsynsmyndigheten Financial Reporting Council har varnat för att AI kan hota revisorers oberoende.</p>
-<p>För Norden … ligger ansvaret för revisionen kvar hos den påskrivande revisorn, och det blir Revisorsinspektionen i Sverige och Finanstilsynet i Norge som får avgöra hur AI-framtaget granskningsunderlag ska bedömas. För branschorganisationerna FAR och norska Revisorforeningen väcker försöket en fråga om kompetensförsörjning: insamling och dokumentation, som agenterna skötte i försöket, är just de uppgifter där juniora revisorer brukar lära sig yrket.</p>
-<p class="news-card__source">Källa: <a href="https://computersweden.se/article/4250198/ai-stallde-battre-fragor-an-revisorerna-i-stort-kpmg-test.html">Computer Sweden</a>, <a href="https://www.realtid.se/it-tech/kpmg-testade-ai-som-revisor-stallde-battre-fragor-an-de-anstallda/">Realtid</a></p>]]></description>
-    </item>
-    <item>
-      <title>Svenska regioner testar språkmodeller för att hitta mönster i vårdens avvikelserapporter</title>
-      <link>https://ai-skiftet.se/nyheter/#dag-2026-11-20</link>
-      <guid isPermaLink="false">ai-skiftet-notis-2026-11-20-svenska-regioner-testar-sprakmodeller-for-att-hitta-monster</guid>
-      <pubDate>Fri, 20 Nov 2026 06:01:00 +0200</pubDate>
-      <dc:creator>Rolf Skogling</dc:creator>
-      <category>forskning</category>
-      <category>norden</category>
-      <description><![CDATA[<p>AI Sweden och tre regioner prövar språkmodeller som analyserar fritexten i vårdens avvikelserapporter, enligt en redovisning som AI Sweden publicerade den 19 november. Projektet heter Regional samverkan kring utveckling av AI-verktyg i vården och omfattar Region Skåne, Region Västmanland och Västra Götalandsregionen.</p>
-<p>Två piloter visades på en workshop: en om avvikelser inom anestesi, operation och intensivvård och en om läkemedelsavvikelser. I en separat studie som AI Sweden också redovisar avidentifieras texterna först genom att direkta och indirekta identifierare tas bort, och därefter mäts om den återstående texten fortfarande kan peka ut en person innan en språkmodell får läsa den. Projektet finansieras av Tillväxtverket via Europeiska regionala utvecklingsfonden, med Innovation Skåne och Sveriges Kommuner och Regioner (SKR) som parter.</p>
-<p>För Norden … visar den separata studien hur integritetsskyddet kan byggas in som ett mätbart steg innan modellen får tillgång till patientnära text, vilket är just den avvägning IMY granskar när vården använder AI. Visar piloterna att metoden håller kan den spridas till fler regioner via SKR, och de norska regionala hälsoföretagen, som har Datatilsynet som motsvarande tillsyn, står inför samma fråga om hur lärdomar ur avvikelser kan tas till vara utan att patientsekretessen urholkas.</p>
-<p class="news-card__source">Källa: <a href="https://www.ai.se/sv/nyheter/sa-kan-sprakmodeller-avsloja-monster-i-vardens-avvikelser">AI Sweden</a></p>]]></description>
     </item>
   </channel>
 </rss>
